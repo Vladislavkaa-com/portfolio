@@ -1,0 +1,462 @@
+/* Базовые настройки */
+:root {
+  --font-main: "Manrope", sans-serif;
+  --color-black: #111111;
+  --color-white: #ffffff;
+  --color-bg-light: #f0f0f0;
+  --color-text-gray: #77777a;
+  --color-gray: #424243;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-main);
+  color: var(--color-black);
+  background-color: var(--color-white);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  max-width: 1368px;
+  margin: 0 auto;
+}
+
+/* Типографика */
+h1 {
+  font-size: 64px;
+  line-height: 100%;
+  font-weight: bold;
+  letter-spacing: -3%;
+  margin-bottom: 30px;
+}
+
+h2 {
+  font-size: 36px;
+  line-height: 120%;
+  font-weight: bold;
+  letter-spacing: -2%;
+  margin-bottom: 40px;
+}
+
+h3 {
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: 3%;
+}
+
+h4 {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 0;
+}
+
+.subtitle {
+  display: block;
+  font-size: 16px;
+  color: var(--color-text-gray);
+  text-transform: lowercase;
+  margin-bottom: 25px;
+  font-weight: 800;
+}
+
+/* Кнопки */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 25px;
+  border-radius: 50px;
+  font-weight: 800;
+  font-size: 13px;
+  background-color: var(--color-black);
+  cursor: pointer;
+  border: none;
+  color: var(--color-white);
+}
+
+.btn i,
+.link-all i {
+  width: 24px;
+  height: 24px;
+  display: inline-flex;
+  align-items: center;
+}
+
+/* Круглая кнопка-стрелка в карточках */
+.btn-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background-color: var(--color-white);
+  border-radius: 50%;
+  margin-top: 10px;
+}
+
+/* Шапка */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 27px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo-icon {
+  width: 47px;
+  height: auto;
+}
+
+.logo-text {
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 10%;
+}
+
+.nav {
+  display: flex;
+  gap: 30px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  gap: 45px;
+  align-items: center;
+  padding-top: 50px;
+  margin-bottom: 60px;
+}
+
+.tag {
+  display: inline-block;
+  background-color: #f4f4f4;
+  padding: 5px 13px;
+  border-radius: 50px;
+  font-size: 11px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 16px;
+  color: var(--color-black);
+  margin-bottom: 40px;
+  font-weight: 600;
+  max-width: 526px;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+/* Блок Объекты */
+.objects {
+  padding-bottom: 60px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 40px;
+}
+
+.section-header h2 {
+  max-width: 436px;
+}
+
+.link-all {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.objects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.card {
+  margin-top: -20px;
+  background: var(--color-bg-light);
+  border-radius: 20px;
+  overflow: hidden;
+  border: none;
+}
+
+.card-img-wrapper {
+  position: relative;
+  height: 245px;
+}
+
+.card-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card-tag {
+  position: absolute;
+  left: 27px;
+  top: 27px;
+  background: var(--color-bg-light);
+  padding: 11px 40px;
+  border-radius: 50px;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.card-info {
+  padding: 29px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center; /* Центрирует кнопку по вертикали относительно текста */
+}
+
+.card-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px; /* Расстояние между текстами ровно 15px */
+}
+
+.price {
+  font-size: 14px;
+  color: var(--color-gray);
+  font-weight: 500;
+}
+
+/* Как мы работаем */
+.bg-light {
+  background-color: var(--color-bg-light);
+}
+
+.process {
+  padding: 54px 0;
+  margin-bottom: 60px;
+}
+
+.process h2 {
+  margin-bottom: 50px;
+}
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 200px;
+  position: relative;
+}
+
+.process-grid::before {
+  display: none;
+}
+
+.process-step {
+  position: relative;
+  z-index: 2;
+}
+
+/* Рисуем линию для каждого шага, КРОМЕ последнего */
+.process-step:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 16px; /* Высота центра кружка (48px / 2 = 24px) */
+
+  /* Линия начинается после кружка и идет до следующего */
+  left: 130px; /* Ширина кружка (48px) + отступ (22px) */
+  width: 183px; /* 100% ширины блока + gap (32px), чтобы достать до следующего */
+
+  height: 1px;
+  background-color: #d9d9d9; /* Цвет линии */
+}
+
+.step-num {
+  width: 32px;
+  height: 32px;
+  background-color: var(--color-black);
+  color: var(--color-white);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.process-step p {
+  margin-top: 15px;
+  font-size: 13px;
+  letter-spacing: 3%;
+  color: var(--color-gray);
+}
+
+/* Наша экспертиза */
+.expertise {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 180px;
+  align-items: center;
+  padding-bottom: 60px;
+}
+
+.expertise-list {
+  margin-top: 50px;
+}
+
+.expertise-list li {
+  display: flex;
+  align-items: center;
+  line-height: 120%;
+  gap: 20px;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background-color: var(--color-bg-light);
+  border-radius: 50%;
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--color-black);
+}
+
+.expertise-stats {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  height: 100%;
+}
+
+.expertise-stats img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.stats-overlay {
+  position: absolute;
+  top: 40px;
+  right: 70px;
+  text-align: left;
+  color: var(--color-black);
+}
+
+.stats-big {
+  display: block;
+  font-size: 48px;
+  font-weight: bold;
+  line-height: 120%;
+}
+
+.stats-text {
+  font-size: 16px;
+  line-height: 120%;
+  font-weight: bold;
+}
+
+/* CTA Баннер */
+.cta-banner {
+  position: relative;
+  background: url("img/cta.png") center/cover no-repeat;
+  text-align: center;
+  color: var(--color-black);
+}
+
+.cta-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-block: 31px;
+  margin-bottom: 50px;
+  background-color: rgba(
+    240,
+    240,
+    240,
+    0.2
+  ); /* Тот самый F0F0F0 с 20% прозрачности */
+  backdrop-filter: blur(5px); /* Сила размытия */
+  min-width: 100%;
+}
+
+.cta-content > h2 {
+  font-size: 32px;
+  max-width: 400px;
+  text-align: center;
+  margin-bottom: 16px;
+  font-weight: bold;
+  letter-spacing: 5%;
+  line-height: 120%;
+}
+
+.cta-content p {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 120%;
+  margin-bottom: 30px;
+}
+
+/* Подвал */
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 35px;
+  border-top: 1px solid var(--color-gray);
+}
+
+.footer-nav {
+  display: flex;
+  gap: 30px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.socials {
+  display: flex;
+  gap: 36px;
+}
+
+.socials img {
+  width: 24px;
+  height: 24px;
+}

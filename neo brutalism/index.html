@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DRUM RIOT - Школа барабанов</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geologica:wght@400;600;800;900&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Общий блок первого экрана -->
+    <div class="hero-section">
+      <header class="header container">
+        <div class="header-inner">
+          <div class="logo">DRUM RIOT.</div>
+
+          <nav class="nav">
+            <a href="#about">О школе</a>
+            <a href="#directions">Обучение</a>
+            <a href="#reviews">Отзывы</a>
+          </nav>
+        </div>
+
+        <a href="../index.html#project-neo" class="btn btn-white">
+          В портфолио <i class="bi bi-arrow-up-right"></i>
+        </a>
+      </header>
+
+      <section class="hero container">
+        <div class="hero-content">
+          <span class="badge">Школа барабанов</span>
+
+          <h1>ПОЧУВСТВУЙ СВОЙ <span class="text-pink">РИТМ.</span></h1>
+
+          <p>
+            Не нужно музыкального образования. <br />Не нужно идеального слуха.
+            <br />Нужны только ты, палочки и желание играть.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#form" class="btn btn-yellow">
+              Хочу на пробный урок
+              <i class="bi bi-arrow-right"></i>
+            </a>
+
+            <a href="#about" class="link-arrow">
+              Узнать больше
+              <i class="bi bi-arrow-down"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <img src="img/hero.png" alt="Барабанщик" />
+        </div>
+      </section>
+    </div>
+    <!-- Бегущая строка / Преимущества -->
+    <section class="features">
+      <div class="container features-grid">
+        <div class="feature-item">
+          <img src="img/lightning.svg" alt="Молния" class="feature-icon" />
+          <div><strong>С нуля</strong><br />и без скуки</div>
+        </div>
+        <div class="feature-item">
+          <img src="img/drum.svg" alt="Барабан" class="feature-icon" />
+          <div><strong>Любая</strong><br />музыка</div>
+        </div>
+        <div class="feature-item">
+          <img src="img/star.svg" alt="Звезда" class="feature-icon" />
+          <div><strong>Индивидуальный</strong><br />подход</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- О школе -->
+    <section id="about" class="about container">
+      <div class="about-image-wrapper">
+        <div class="image-backdrop"></div>
+        <img src="img/about.png" alt="Барабанная установка" class="about-img" />
+      </div>
+      <div class="about-content">
+        <span class="badge">О школе</span>
+        <h2>МЕНЬШЕ ТЕОРИИ.<br />БОЛЬШЕ ЗВУКА.</h2>
+        <p>
+          <strong>DRUM RIOT — место, где музыка становится частью жизни.</strong
+          ><br />
+          Мы создали школу для тех,<br />
+          кто давно хотел сесть за барабанную установку,<br />
+          но все откладывал на потом.
+        </p>
+      </div>
+      <div class="about-stats">
+        <div class="stat-item">
+          <span class="stat-number">500+</span>
+          <span class="stat-label">Учеников</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">8</span>
+          <span class="stat-label">Лет опыта</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">100%</span>
+          <span class="stat-label">Музыка</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Направления -->
+    <section id="directions" class="directions container">
+      <div class="directions-grid">
+        <div class="directions-title">
+          <span class="badge">Направления</span>
+          <h2>ВЫБЕРИ<br />СВОЙ УДАР.</h2>
+        </div>
+        <div class="card card-white">
+          <h3>НОВИЧОК</h3>
+          <p>Обучение с нуля. Базовые ритмы, координация.</p>
+          <div class="card-footer">
+            <span>от 3500 ₽ / урок</span>
+            <i class="bi bi-arrow-right"></i>
+          </div>
+        </div>
+        <div class="card card-pink">
+          <h3>РОК-ЗВЕЗДА</h3>
+          <p>Для тех, кто уже играет. Скорость и техника.</p>
+          <div class="card-footer">
+            <span>от 4000 ₽ / урок</span>
+            <i class="bi bi-arrow-right"></i>
+          </div>
+        </div>
+        <div class="card card-yellow">
+          <h3>ПРОФИ</h3>
+          <p>Продвинутая техника, импровизация.</p>
+          <div class="card-footer">
+            <span>от 4500 ₽ / урок</span>
+            <i class="bi bi-arrow-right"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Форма записи -->
+    <section id="form" class="cta-section">
+      <div class="container cta-container">
+        <div class="cta-content">
+          <span class="badge">Первый шаг</span>
+          <h2>ХВАТИТ<br />ОТКЛАДЫВАТЬ</h2>
+          <p>
+            Первый урок — возможность познакомиться<br />
+            с инструментом и понять, насколько это твое.
+          </p>
+        </div>
+        <div class="form-wrapper">
+          <h3>НАЧНИ ИГРАТЬ!</h3>
+          <form action="#">
+            <input type="text" placeholder="Твое имя" required />
+            <input type="email" placeholder="Телефон или email" required />
+            <select>
+              <option value="" disabled selected>Твой уровень</option>
+              <option value="novice">Новичок</option>
+              <option value="rockstar">Рок-звезда</option>
+              <option value="pro">Профи</option>
+            </select>
+            <button type="submit" class="btn btn-yellow">
+              Записаться <i class="bi bi-arrow-up-right"></i>
+            </button>
+            <p class="form-disclaimer">
+              *Нажимая на кнопку, вы соглашаетесь<br />на обработку персональных
+              данных.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Отзывы и FAQ -->
+    <section class="reviews-faq container">
+      <div id="reviews" class="reviews">
+        <span class="badge">Отзывы</span>
+        <div class="reviews-grid">
+          <h2>ОНИ УЖЕ<br />В ИГРЕ.</h2>
+          <div class="review-card">
+            <span class="icon">‘‘</span>
+            <p>
+              "Пришел вообще без опыта. Через месяц уже играл любимые песни."
+            </p>
+            <strong>Максим, 27 лет</strong>
+          </div>
+          <div class="review-card">
+            <span class="icon">‘‘</span>
+            <p>
+              "Всегда мечтала играть в группе. Здесь очень комфортная
+              атмосфера!"
+            </p>
+            <strong>Аня, 23 года</strong>
+          </div>
+        </div>
+      </div>
+      <div class="faq">
+        <span class="badge">FAQ</span>
+        <h2>ЕСТЬ<br />ВОПРОСЫ?</h2>
+        <a href="#" class="link-arrow"
+          >перейти к FAQ <i class="bi bi-arrow-right"></i
+        ></a>
+        <img src="img/light.png" alt="Молния" class="faq-deco" />
+      </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-logo">
+          DRUM<br />RIOT.
+          <p>Играй громко.<br />Живи еще громче</p>
+        </div>
+        <div class="footer-contacts">
+          <a href="mailto:hello@drumriot.com"
+            >hello@drumriot.com<i class="bi bi-arrow-up-right"></i
+          ></a>
+          <a href="#">Instagram <i class="bi bi-arrow-up-right"></i></a>
+          <a href="#">TikTok <i class="bi bi-arrow-up-right"></i></a>
+        </div>
+      </div>
+      <img src="img/lighthing.png" alt="Декор" class="footer-deco" />
+    </footer>
+  </body>
+</html>
