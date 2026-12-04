@@ -64,3 +64,15 @@ form.addEventListener("submit", async (e) => {
     submitBtn.disabled = false;
   }
 });
+
+document.addEventListener("DOMContentLoaded", function () {
+  const menu = document.querySelector(".mobile-menu");
+
+  if (menu) {
+    document.addEventListener("click", function (event) {
+      if (menu.hasAttribute("open") && !menu.contains(event.target)) {
+        menu.removeAttribute("open");
+      }
+    });
+  }
+});

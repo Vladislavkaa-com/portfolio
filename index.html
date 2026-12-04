@@ -19,11 +19,22 @@
   <body>
     <!-- Главная -->
     <header id="home">
-      <nav>
+      <nav class="desktop-nav">
         <a href="#home">Главная</a>
         <a href="#projects">Проекты</a>
         <a href="#contacts">Контакты</a>
       </nav>
+
+      <details class="mobile-menu">
+        <summary aria-label="Открыть меню">
+          <span></span><span></span><span></span>
+        </summary>
+        <nav class="mobile-nav">
+          <a href="#home">Главная</a>
+          <a href="#projects">Проекты</a>
+          <a href="#contacts">Контакты</a>
+        </nav>
+      </details>
 
       <div class="hero">
         <h1>ГРАФИЧЕСКИЙ ДИЗАЙН</h1>
@@ -111,6 +122,9 @@
     <!-- Контакты -->
     <section id="contacts">
       <h2>СВЯЗЬ СО МНОЙ</h2>
+
+      <!-- ФОТОГРАФИЯ ПУЗЫРЯ ВМЕСТО CSS-ЭФФЕКТА -->
+      <img src="img/bubbleFooter.png" class="contact-bubble" alt="Пузырь" />
 
       <div class="contacts-list">
         <a href="https://vk.com/vladakoneva" class="contact"

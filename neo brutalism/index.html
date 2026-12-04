@@ -33,6 +33,18 @@
         <a href="../index.html#project-neo" class="btn btn-white">
           В портфолио <i class="bi bi-arrow-up-right"></i>
         </a>
+
+        <details class="mobile-menu">
+          <summary aria-label="Открыть меню">
+            <span></span><span></span><span></span>
+          </summary>
+          <nav>
+            <a href="#about">О школе</a>
+            <a href="#directions">Обучение</a>
+            <a href="#reviews">Отзывы</a>
+            <a href="../index.html#project-neo">В портфолио</a>
+          </nav>
+        </details>
       </header>
 
       <section class="hero container">
@@ -47,12 +59,9 @@
           </p>
 
           <div class="hero-actions">
-            <a href="#form" class="btn btn-yellow">
-              Хочу на пробный урок
-              <i class="bi bi-arrow-right"></i>
-            </a>
+            <a href="#form" class="btn btn-yellow"> Хочу на пробный урок </a>
 
-            <a href="#about" class="link-arrow">
+            <a href="#about" class="arrow-down">
               Узнать больше
               <i class="bi bi-arrow-down"></i>
             </a>
@@ -92,8 +101,9 @@
         <span class="badge">О школе</span>
         <h2>МЕНЬШЕ ТЕОРИИ.<br />БОЛЬШЕ ЗВУКА.</h2>
         <p>
-          <strong>DRUM RIOT — место, где музыка становится частью жизни.</strong
-          ><br />
+          <strong
+            >DRUM RIOT — место, где музыка становится частью жизни.</strong
+          >
           Мы создали школу для тех,<br />
           кто давно хотел сесть за барабанную установку,<br />
           но все откладывал на потом.
@@ -120,31 +130,31 @@
       <div class="directions-grid">
         <div class="directions-title">
           <span class="badge">Направления</span>
-          <h2>ВЫБЕРИ<br />СВОЙ УДАР.</h2>
+          <h2>ВЫБЕРИ СВОЙ УДАР.</h2>
         </div>
         <div class="card card-white">
           <h3>НОВИЧОК</h3>
           <p>Обучение с нуля. Базовые ритмы, координация.</p>
-          <div class="card-footer">
-            <span>от 3500 ₽ / урок</span>
+          <a href="#" class="card-footer">
+            от 3500 ₽ / урок
             <i class="bi bi-arrow-right"></i>
-          </div>
+          </a>
         </div>
         <div class="card card-pink">
           <h3>РОК-ЗВЕЗДА</h3>
           <p>Для тех, кто уже играет. Скорость и техника.</p>
-          <div class="card-footer">
-            <span>от 4000 ₽ / урок</span>
+          <a href="#" class="card-footer">
+            от 4000 ₽ / урок
             <i class="bi bi-arrow-right"></i>
-          </div>
+          </a>
         </div>
         <div class="card card-yellow">
           <h3>ПРОФИ</h3>
           <p>Продвинутая техника, импровизация.</p>
-          <div class="card-footer">
-            <span>от 4500 ₽ / урок</span>
+          <a href="#" class="card-footer">
+            от 4500 ₽ / урок
             <i class="bi bi-arrow-right"></i>
-          </div>
+          </a>
         </div>
       </div>
     </section>
@@ -209,7 +219,7 @@
       <div class="faq">
         <span class="badge">FAQ</span>
         <h2>ЕСТЬ<br />ВОПРОСЫ?</h2>
-        <a href="#" class="link-arrow"
+        <a href="#" class="faq-text link-arrow"
           >перейти к FAQ <i class="bi bi-arrow-right"></i
         ></a>
         <img src="img/light.png" alt="Молния" class="faq-deco" />
@@ -233,5 +243,18 @@
       </div>
       <img src="img/lighthing.png" alt="Декор" class="footer-deco" />
     </footer>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const menu = document.querySelector(".mobile-menu");
+
+        if (menu) {
+          document.addEventListener("click", function (event) {
+            if (menu.hasAttribute("open") && !menu.contains(event.target)) {
+              menu.removeAttribute("open");
+            }
+          });
+        }
+      });
+    </script>
   </body>
 </html>

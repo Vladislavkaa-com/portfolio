@@ -34,6 +34,17 @@
         <div class="cart">
           <a href="../index.html#project-swiss">В портфолио</a>
         </div>
+        <details class="mobile-menu">
+          <summary aria-label="Открыть меню">
+            <span></span><span></span><span></span>
+          </summary>
+          <nav>
+            <a href="#">О бренде</a>
+            <a href="#">Коллекция</a>
+            <a href="#">Контакты</a>
+            <a href="../index.html#project-swiss">В портфолио</a>
+          </nav>
+        </details>
       </header>
       <div class="hero-content">
         <h1>Тяжёлое —<br />парит.<br />Лёгкое —<br />остаётся.</h1>
@@ -165,5 +176,18 @@
         /></a>
       </div>
     </footer>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const menu = document.querySelector(".mobile-menu");
+
+        if (menu) {
+          document.addEventListener("click", function (event) {
+            if (menu.hasAttribute("open") && !menu.contains(event.target)) {
+              menu.removeAttribute("open");
+            }
+          });
+        }
+      });
+    </script>
   </body>
 </html>
