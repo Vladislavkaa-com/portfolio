@@ -527,9 +527,7 @@ h4 {
   object-fit: contain;
 }
 
-/* =========================================
-   HOVER-ЭФФЕКТЫ
-   ========================================= */
+/* hover-эффекты */
 .btn:hover {
   background: #333;
 }
@@ -546,9 +544,7 @@ h4 {
   transform: translateX(3px);
 }
 
-/* =========================================
-   ПЛАНШЕТ / 1050px
-   ========================================= */
+/* ширина - 1050px */
 @media (max-width: 1050px) {
   .container {
     padding-left: 52px;
@@ -739,9 +735,7 @@ h4 {
   }
 }
 
-/* =========================================
-   МОБИЛЬНЫЙ / 768px
-   ========================================= */
+/* ширина - 768px */
 @media (max-width: 768px) {
   .container {
     padding-left: 52px;
@@ -766,7 +760,6 @@ h4 {
   .header .btn {
     display: none;
   }
-
   .mobile-menu {
     display: block;
     position: relative;
@@ -990,8 +983,6 @@ h4 {
   .stats-text {
     font-size: 8px;
   }
-
-  /* CTA для 768px */
   .cta-banner {
     padding: 25px 0;
   }
@@ -1020,7 +1011,6 @@ h4 {
     height: 16px;
     font-size: 16px;
   }
-
   .footer {
     padding: 15px 52px;
     gap: 8px;
@@ -1047,9 +1037,7 @@ h4 {
   }
 }
 
-/* =========================================
-   УЗКИЙ МОБИЛЬНЫЙ / 480px
-   ========================================= */
+/* ширина - 480px */
 @media (max-width: 480px) {
   .container {
     padding-left: 32px;
@@ -1236,8 +1224,6 @@ h4 {
   .stats-text {
     font-size: 7px;
   }
-
-  /* CTA для 480px */
   .cta-banner {
     padding: 20px 0;
   }
@@ -1266,7 +1252,6 @@ h4 {
     height: 12px;
     font-size: 12px;
   }
-
   .footer {
     padding: 12px 32px;
     gap: 6px;
@@ -1289,52 +1274,43 @@ h4 {
   }
 }
 
-/* Дополнительная адаптация: промежуточные размеры экранов */
+/* Адаптация для промежуточных размеров экранов */
 @media (min-width: 481px) and (max-width: 600px) {
   .container {
     padding-left: 28px;
     padding-right: 28px;
   }
-
   .header {
     padding-left: 28px;
     padding-right: 28px;
   }
-
   .hero {
     grid-template-columns: 1fr;
     gap: 28px;
   }
-
   .hero-image {
     max-width: 100%;
   }
-
   .objects-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 16px;
   }
-
   .card-info {
     padding: 18px;
     gap: 12px;
     flex-wrap: wrap;
   }
-
   .process-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 32px;
   }
-
   .process-step:not(:last-child)::after {
     display: none;
   }
-
   .expertise {
     grid-template-columns: 1fr;
     gap: 32px;
   }
-
   .section-header {
     gap: 18px;
     flex-wrap: wrap;

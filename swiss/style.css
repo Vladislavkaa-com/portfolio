@@ -47,7 +47,6 @@ a {
   overflow: hidden;
 }
 
-/* Картинка на фоне, уходит под контент */
 .hero-bg-image {
   position: absolute;
   top: 0;
@@ -58,7 +57,6 @@ a {
   z-index: 1;
 }
 
-/* Шапка поверх картинки */
 .header {
   position: absolute;
   top: 0;
@@ -83,7 +81,6 @@ a {
   gap: 1.375rem;
 }
 
-/* Текст на главном экране */
 .cart {
   color: var(--text-light);
   font-size: 1.25rem;
@@ -114,7 +111,6 @@ a {
   text-transform: uppercase;
 }
 
-/* Основная кнопка */
 .btn-primary {
   display: inline-flex;
   align-items: center;
@@ -130,7 +126,6 @@ a {
     color 0.3s ease;
 }
 
-/* Стрелка чуть отодвинута от текста */
 .btn-primary span {
   margin-left: 1.25rem;
   font-size: 1.25rem;
@@ -138,7 +133,7 @@ a {
   display: inline-block;
 }
 
-/* Блок "О бренде" - три колонки, картинки по бокам */
+/* Блок "О бренде" */
 .about {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
@@ -160,7 +155,6 @@ a {
   object-fit: cover;
 }
 
-/* Центральный блок с текстом */
 .about-text {
   display: flex;
   flex-direction: column;
@@ -189,7 +183,6 @@ a {
   max-width: 16.875rem;
 }
 
-/* Коллекция ароматов */
 .collection {
   margin-block: 3.75rem;
   padding-block: 3.75rem;
@@ -203,7 +196,6 @@ a {
   margin-bottom: 3.75rem;
 }
 
-/* Сетка из 3 карточек */
 .cards-container {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -212,7 +204,6 @@ a {
   margin: 0 auto;
 }
 
-/* Карточка: рамка, отступы внутри, тянется по высоте */
 .card {
   border: 1px solid var(--border-color);
   border-bottom: 3px solid var(--border-color);
@@ -240,7 +231,6 @@ a {
   display: block;
 }
 
-/* Номер и название поверх картинки */
 .card-overlay-label {
   position: absolute;
   top: 1.25rem;
@@ -253,7 +243,6 @@ a {
   text-align: left;
 }
 
-/* Подвал карточки: описание слева, кнопка справа */
 .card-info {
   display: flex;
   justify-content: space-between;
@@ -280,7 +269,6 @@ a {
   color: var(--text-dark);
 }
 
-/* Кнопка "Выбрать аромат" с нижней линией */
 .card-btn {
   font-size: 0.75rem;
   color: var(--text-dark);
@@ -299,7 +287,7 @@ a {
   display: inline-block;
 }
 
-/* Баннер с текстом и фото */
+/* Баннер */
 .banner {
   display: flex;
   background-color: #b6a190;
@@ -349,7 +337,6 @@ a {
   font-size: 0.6875rem;
 }
 
-/* Логотип и слоган слева */
 .footer-left {
   display: flex;
   align-items: center;
@@ -363,7 +350,6 @@ a {
   padding-right: 1.875rem;
 }
 
-/* Вертикальная черта между лого и слоганом */
 .footer-left .logo::after {
   content: "";
   position: absolute;
@@ -386,7 +372,6 @@ a {
   color: var(--text-dark);
 }
 
-/* Иконки соцсетей */
 .footer-social {
   display: flex;
   gap: 1.875rem;
@@ -409,8 +394,7 @@ a {
   display: block;
 }
 
-/* --- Ховеры --- */
-/* Подчеркивание для текстовых ссылок */
+/* --- hover-эффекты --- */
 .nav a,
 .mobile-menu nav a,
 .cart a {
@@ -425,7 +409,6 @@ a {
   text-underline-offset: 4px;
 }
 
-/* Кнопка меняет цвет, стрелка уезжает вправо */
 .btn-primary:hover {
   background-color: #ded0c7;
   color: var(--text-dark);
@@ -436,18 +419,15 @@ a {
   transform: translateX(4px);
 }
 
-/* Текст кнопки в карточке становится полупрозрачным */
 .card-btn:hover {
   opacity: 0.5;
 }
 
-/* Мобильное меню по умолчанию скрыто, покажем только на мобилках */
 .mobile-menu {
   display: none;
 }
 
-/* --- Адаптив --- */
-/* Ноутбуки (1050px и меньше) */
+/* --- ширина - 1050px --- */
 @media (max-width: 1050px) {
   .hero {
     padding: 0 3rem;
@@ -508,9 +488,8 @@ a {
   }
 }
 
-/* Планшеты в портретной ориентации и узкие окна (от 481px до 850px) */
+/* --- ширина - 850px --- */
 @media (max-width: 850px) {
-  /* Уменьшаем отступы в карточках, чтобы дать место контенту */
   .card {
     padding-inline: 0.5rem;
   }
@@ -519,11 +498,10 @@ a {
     height: 12rem;
   }
 
-  /* Перестраиваем контент карточки в колонку */
   .card-info {
     flex-direction: column;
-    align-items: flex-start; /* Выравниваем по левому краю */
-    gap: 1rem; /* Отступ между текстом и кнопкой */
+    align-items: flex-start;
+    gap: 1rem;
     padding: 1rem 0.5rem;
   }
 
@@ -531,9 +509,8 @@ a {
     gap: 0.5rem;
   }
 
-  /* Уменьшаем шрифты, чтобы текст помещался */
   .card-desc {
-    font-size: 0.6875rem; /* 11px */
+    font-size: 0.6875rem;
     line-height: 1.3;
   }
 
@@ -541,17 +518,16 @@ a {
     font-size: 1rem;
   }
 
-  /* Кнопку выравниваем по левому краю (или можно по центру) */
   .card-btn {
     align-self: flex-start;
-    font-size: 0.625rem; /* 10px */
+    font-size: 0.625rem;
     padding-bottom: 0.25rem;
-    width: 100%; /* Растягиваем на всю ширину для аккуратности */
-    justify-content: space-between; /* Текст слева, стрелка справа */
+    width: 100%;
+    justify-content: space-between;
   }
 }
 
-/* Планшеты (768px и меньше) */
+/* --- ширина - 768px --- */
 @media (max-width: 768px) {
   .hero {
     padding: 0 2rem;
@@ -661,7 +637,6 @@ a {
     padding: 1.5rem 2rem;
   }
 
-  /* Убираем слоган и черту, оставляем только лого */
   .footer-left p,
   .footer-left .logo::after {
     display: none;
@@ -691,7 +666,7 @@ a {
   }
 }
 
-/* Промежуточный брейкпоинт, чтобы карточки не ломались на узких планшетах */
+/* Адаптация для промежуточных размеров экранов*/
 @media (max-width: 650px) {
   .collection {
     padding-inline: 1rem;
@@ -734,7 +709,7 @@ a {
   }
 }
 
-/* Телефоны (480px и меньше) */
+/* ширина - 480px */
 @media (max-width: 480px) {
   .hero {
     height: 13.5rem;
@@ -751,7 +726,6 @@ a {
     font-size: 1rem;
   }
 
-  /* Скрываем десктопное меню, показываем гамбургер */
   .nav,
   .cart {
     display: none;
@@ -771,7 +745,6 @@ a {
     padding: 0.3rem;
   }
 
-  /* Убираем стандартную стрелочку у details */
   .mobile-menu summary::-webkit-details-marker {
     display: none;
   }
@@ -784,7 +757,6 @@ a {
     transition: 0.3s;
   }
 
-  /* Выпадающее меню */
   .mobile-menu nav {
     position: absolute;
     top: 100%;
@@ -831,7 +803,6 @@ a {
     margin-left: 0.625rem;
   }
 
-  /* На мобилках блок о бренде скрываем */
   .about {
     display: none;
   }
@@ -862,7 +833,6 @@ a {
     font-size: 0.375rem;
   }
 
-  /* Текст и кнопка в карточке встают друг под другом */
   .card-info {
     flex-direction: column;
     align-items: center;
@@ -940,7 +910,7 @@ a {
   }
 }
 
-/* Дополнительная адаптация: промежуточные размеры экранов */
+/* Адаптация для промежуточных размеров экранов */
 @media (min-width: 481px) and (max-width: 600px) {
   .hero {
     padding-left: 2rem;

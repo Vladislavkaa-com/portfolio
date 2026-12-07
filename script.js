@@ -28,9 +28,8 @@ dialog.addEventListener("click", (e) => {
 
 // Показать сообщение об успехе после отправки (без перезагрузки страницы)
 form.addEventListener("submit", async (e) => {
-  e.preventDefault(); // Отменяем стандартную перезагрузку
+  e.preventDefault(); // Отмена стандартной перезагрузки
 
-  // Меняем текст кнопки на время отправки
   const submitBtn = form.querySelector(".submit-btn");
   const originalText = submitBtn.innerHTML;
   submitBtn.innerHTML = "Отправка...";
@@ -44,15 +43,13 @@ form.addEventListener("submit", async (e) => {
     });
 
     if (response.ok) {
-      // Успех!
       form.innerHTML =
         '<p style="text-align:center; font-size: 18px; color: #4ade80; padding: 20px 0;">Спасибо! Письмо отправлено. Я свяжусь с вами в ближайшее время.</p>';
       setTimeout(() => {
         dialog.close();
-        // Возвращаем форму обратно через 3 секунды после закрытия
         setTimeout(() => {
-          form.innerHTML = originalHTML; // См. примечание ниже
-          location.reload(); // Самый простой способ сбросить форму, если не хотите возиться с HTML
+          form.innerHTML = originalHTML;
+          location.reload();
         }, 500);
       }, 2000);
     } else {

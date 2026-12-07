@@ -4,8 +4,12 @@
   box-sizing: border-box;
 }
 
-html {
-  scroll-behavior: smooth;
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  position: relative;
 }
 
 body {
@@ -13,6 +17,7 @@ body {
   color: #ffffff;
   font-family: Manrope, sans-serif;
   overflow-x: hidden;
+  overflow-x: clip;
 }
 
 /* Навигация */
@@ -349,12 +354,41 @@ dialog {
   margin: auto;
   border: 1px solid transparent;
   padding: 30px;
-  border-radius: 20px;
+  border-radius: 16px;
   width: 90%;
-  max-width: 400px;
+  max-width: 500px;
   background:
-    linear-gradient(#101d2b, #101d2b) padding-box,
+    linear-gradient(#0f1218, #0f1218) padding-box,
     linear-gradient(90deg, #314b5c, #679ec2, #314b5c) border-box;
+  color: #fff;
+  font-family: inherit;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.8);
+  position: relative;
+}
+
+.dialog-close {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: transparent;
+  border: none;
+  color: #a0b0c0;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 5px;
+  transition: 0.3s;
+}
+
+.dialog-close:hover {
+  color: #ffffff;
+}
+
+.dialog-title {
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 22px;
+  font-weight: normal;
+  letter-spacing: 1px;
 }
 
 .contact-form {
@@ -413,7 +447,11 @@ dialog {
   margin-top: 10px;
 }
 
-/* Ховеры */
+.submit-btn:hover {
+  background: #4a5a6a;
+}
+
+/* hover-эффекты */
 .down:hover {
   color: #00bdeb;
   border: 3px solid transparent;
@@ -449,6 +487,7 @@ nav a:hover {
   transform: translateY(-3px);
 }
 
+/* адаптация - 1050px */
 @media (max-width: 1050px) {
   header {
     min-height: 550px;
@@ -501,6 +540,7 @@ nav a:hover {
   }
 }
 
+/* адаптация - 768px */
 @media (max-width: 768px) {
   header {
     height: auto;
@@ -651,6 +691,7 @@ nav a:hover {
   }
 }
 
+/* адаптация - 650px */
 @media (max-width: 650px) {
   .contacts-list {
     flex-direction: column;
@@ -671,6 +712,7 @@ nav a:hover {
   }
 }
 
+/* адаптация - 480px */
 @media (max-width: 480px) {
   header {
     min-height: auto;
@@ -890,9 +932,41 @@ nav a:hover {
     font-size: 8px;
     width: 100%;
   }
+
+  dialog {
+    width: 95%;
+    padding: 20px;
+    border-radius: 12px;
+  }
+
+  .dialog-title {
+    font-size: 18px;
+    margin-bottom: 15px;
+  }
+
+  .dialog-close {
+    top: 10px;
+    right: 10px;
+    font-size: 20px;
+  }
+
+  .contact-form {
+    gap: 12px;
+  }
+
+  .form-group input,
+  .form-group textarea {
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+
+  .submit-btn {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
 }
 
-/* Дополнительная адаптация: промежуточные размеры экранов */
+/* Адаптация для промежуточных размеров экранов */
 @media (min-width: 769px) and (max-width: 900px) {
   nav {
     gap: 14px;
