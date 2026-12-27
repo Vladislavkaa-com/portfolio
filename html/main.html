@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="../img/favicon.png" type="image/x-icon" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="../css/main.css" />
+    <title>Portfolio</title>
+  </head>
+  <body>
+    <div class="board">
+      <div class="container-inner">
+        <div class="grid grid-top">
+          <div class="card">
+            <div class="card-title">Контакты</div>
+            <a href="#" class="card-btn" id="openContacts"
+              ><i class="bi bi-arrow-right"></i
+            ></a>
+          </div>
+
+          <div class="card">
+            <div class="card-title">Обо мне</div>
+            <a href="about.html" class="card-btn"
+              ><i class="bi bi-arrow-right"></i
+            ></a>
+          </div>
+
+          <div class="card">
+            <div class="card-title">Политика<br />конфиденциальности</div>
+            <a href="privacy.html" class="card-btn"
+              ><i class="bi bi-arrow-right"></i
+            ></a>
+          </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="grid grid-bottom">
+          <div class="card">
+            <div class="card-title">AERIS</div>
+            <div class="card-subtitle">Swiss Editorial</div>
+            <div class="card-desc">
+              Хотелось показать парфюм как невесомость — швейцарский стиль с
+              типографикой и воздухом держит легкость. Крупный заголовок,
+              спокойная палитра и фактуры стекла и камня добавляют глубину.
+            </div>
+            <a href="swiss.html" class="card-btn"
+              ><i class="bi bi-arrow-right"></i
+            ></a>
+          </div>
+
+          <div class="card">
+            <div class="card-title">DRUM RIOT</div>
+            <div class="card-subtitle">Neo Brutalism</div>
+            <div class="card-desc">
+              Хотелось, чтобы школа барабанов воспринималась доступно и без
+              пафоса — нео-брутализм с его громкой типографикой и прямотой как
+              раз это и передает, снимая страх и задавая ритм. Круглый шрифт,
+              жёлтые акценты и ч/б фото рук с палочками усиливают энергию.
+            </div>
+            <a href="brutalism.html" class="card-btn"
+              ><i class="bi bi-arrow-right"></i
+            ></a>
+          </div>
+
+          <div class="card">
+            <div class="card-title">MONOLITH ESTATE</div>
+            <div class="card-subtitle">Conversion Minimalism</div>
+            <div class="card-desc">
+              Задача была показать премиальную недвижимость и вызвать доверие —
+              минимализм с его спокойной сеткой и воздухом убирает лишнее и
+              держит фокус на объектах и этапах сделки. Понятные блоки,
+              спокойные цвета и аккуратные CTA выстраивают логику.
+            </div>
+            <a href="minimalism.html" class="card-btn"
+              ><i class="bi bi-arrow-right"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <dialog id="contactDialog" class="contacts-dialog">
+      <button id="closeFormBtn" class="dialog-close" aria-label="Закрыть">
+        ✕
+      </button>
+
+      <h2 class="dialog-title">Контакты</h2>
+      <p class="dialog-subtitle">Открыта к удаленной работе и первым задачам</p>
+
+      <div class="dialog-links">
+        <a
+          class="dialog-link"
+          href="https://t.me/Vlada279"
+          target="_blank"
+          rel="noopener"
+        >
+          <span class="dialog-link-left">
+            <span class="dialog-link-icon">
+              <i class="bi bi-send"></i>
+            </span>
+            <span class="dialog-link-label">Telegram</span>
+          </span>
+          <span class="dialog-link-arrow">
+            <i class="bi bi-arrow-right"></i>
+          </span>
+        </a>
+
+        <button class="dialog-link" id="openEmailForm" type="button">
+          <span class="dialog-link-left">
+            <span class="dialog-link-icon">
+              <i class="bi bi-envelope"></i>
+            </span>
+            <span class="dialog-link-label">Email</span>
+          </span>
+          <span class="dialog-link-arrow">
+            <i class="bi bi-arrow-right"></i>
+          </span>
+        </button>
+      </div>
+    </dialog>
+
+    <dialog id="emailDialog" class="contacts-dialog email-dialog">
+      <button id="closeEmailBtn" class="dialog-close" aria-label="Закрыть">
+        ✕
+      </button>
+
+      <h2 class="dialog-title">Связь со мной</h2>
+      <p class="dialog-subtitle">Опишите задачу — отвечу на почту</p>
+
+      <form
+        action="https://formspree.io/f/mljjkqqj"
+        method="POST"
+        class="contact-form"
+        id="actualForm"
+      >
+        <div class="form-group">
+          <label for="name">Ваше имя</label>
+          <input type="text" id="name" name="name" required placeholder="Имя" />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Ваш Email</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            required
+            placeholder="example@mail.com"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="message">Сообщение</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="4"
+            required
+            placeholder="Описание ТЗ"
+          ></textarea>
+        </div>
+
+        <!-- Защита от спама -->
+        <input type="text" name="_gotcha" style="display: none" />
+
+        <button type="submit" class="submit-btn">
+          Отправить сообщение <span class="bi bi-arrow-right"></span>
+        </button>
+      </form>
+
+      <button type="button" class="back-btn" id="backToContacts">
+        <i class="bi bi-arrow-left"></i> Назад к контактам
+      </button>
+    </dialog>
+
+    <script src="../js/main.js"></script>
+  </body>
+</html>
