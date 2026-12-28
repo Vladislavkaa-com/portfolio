@@ -1,6 +1,5 @@
 @import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap");
 
-/* Базовые настройки */
 :root {
   --font-main: "Manrope", sans-serif;
   --color-black: #111111;
@@ -41,7 +40,6 @@ img {
   display: block;
 }
 
-/* Контейнер с отступами */
 .container {
   max-width: 1368px;
   margin: 0 auto;
@@ -49,7 +47,6 @@ img {
   padding-right: 72px;
 }
 
-/* Типографика */
 h1 {
   font-size: 64px;
   line-height: 100%;
@@ -87,7 +84,6 @@ h4 {
   font-weight: 800;
 }
 
-/* Кнопки */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -151,7 +147,6 @@ h4 {
   transition: transform 0.2s ease;
 }
 
-/* Шапка */
 .header {
   display: flex;
   justify-content: space-between;
@@ -203,7 +198,6 @@ h4 {
   display: none;
 }
 
-/* Hero Section */
 .hero {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -237,7 +231,6 @@ h4 {
   object-fit: cover;
 }
 
-/* Блок Объекты */
 .objects {
   padding-bottom: 60px;
 }
@@ -316,7 +309,6 @@ h4 {
   font-weight: 500;
 }
 
-/* Как мы работаем */
 .bg-light {
   background-color: var(--color-bg-light);
 }
@@ -377,7 +369,6 @@ h4 {
   color: var(--color-gray);
 }
 
-/* Наша экспертиза */
 .expertise {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -452,7 +443,6 @@ h4 {
   display: block;
 }
 
-/* CTA Баннер */
 .cta-banner {
   background-color: var(--color-white);
   padding: 60px 0;
@@ -497,7 +487,6 @@ h4 {
   white-space: nowrap;
 }
 
-/* Подвал */
 .footer {
   display: flex;
   justify-content: space-between;
@@ -527,24 +516,26 @@ h4 {
   object-fit: contain;
 }
 
-/* hover-эффекты */
 .btn:hover {
   background: #333;
 }
+
 .btn:hover .bi-arrow-right-short {
   transform: translateX(4px);
 }
+
 .link-all:hover .bi-arrow-right-short {
   transform: translateX(4px);
 }
+
 .btn-arrow:hover {
   opacity: 0.5;
 }
+
 .btn-arrow:hover .bi-arrow-right-short {
   transform: translateX(3px);
 }
 
-/* ширина - 1050px */
 @media (max-width: 1050px) {
   .container {
     padding-left: 52px;
@@ -735,7 +726,6 @@ h4 {
   }
 }
 
-/* ширина - 768px */
 @media (max-width: 768px) {
   .container {
     padding-left: 52px;
@@ -754,9 +744,7 @@ h4 {
     font-size: 9px;
     letter-spacing: 0.8px;
   }
-  .nav {
-    display: none;
-  }
+  .nav,
   .header .btn {
     display: none;
   }
@@ -1037,7 +1025,6 @@ h4 {
   }
 }
 
-/* ширина - 480px */
 @media (max-width: 480px) {
   .container {
     padding-left: 32px;
@@ -1274,7 +1261,6 @@ h4 {
   }
 }
 
-/* Адаптация для промежуточных размеров экранов */
 @media (min-width: 481px) and (max-width: 600px) {
   .container {
     padding-left: 28px;

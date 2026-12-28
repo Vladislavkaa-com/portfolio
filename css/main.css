@@ -55,25 +55,19 @@ body {
 
   opacity: 0;
   transform: translateY(10px);
-  -webkit-transform: translateY(10px);
   transition:
     opacity 0.5s ease,
     transform 0.5s ease;
-  -webkit-transition:
-    opacity 0.5s ease,
-    -webkit-transform 0.5s ease;
 }
 
 body.page-loaded {
   opacity: 1;
   transform: translateY(0);
-  -webkit-transform: translateY(0);
 }
 
 body.page-leaving {
   opacity: 0;
   transform: translateY(-10px);
-  -webkit-transform: translateY(-10px);
 }
 
 .board {
@@ -100,22 +94,7 @@ body.page-leaving {
 
   opacity: 0;
   transform: scale(0.98);
-  -webkit-transform: scale(0.98);
   animation: boardFadeIn 0.8s ease forwards;
-  -webkit-animation: boardFadeIn 0.8s ease forwards;
-}
-
-@-webkit-keyframes boardFadeIn {
-  from {
-    opacity: 0;
-    -webkit-transform: scale(0.98);
-    transform: scale(0.98);
-  }
-  to {
-    opacity: 1;
-    -webkit-transform: scale(1);
-    transform: scale(1);
-  }
 }
 
 @keyframes boardFadeIn {
@@ -160,25 +139,9 @@ body.page-leaving {
   );
   position: relative;
   transform-origin: center;
-  -webkit-transform-origin: center;
   opacity: 0;
   transform: scaleX(0);
-  -webkit-transform: scaleX(0);
   animation: dividerGrow 0.8s ease forwards;
-  -webkit-animation: dividerGrow 0.8s ease forwards;
-}
-
-@-webkit-keyframes dividerGrow {
-  from {
-    -webkit-transform: scaleX(0);
-    transform: scaleX(0);
-    opacity: 0;
-  }
-  to {
-    -webkit-transform: scaleX(1);
-    transform: scaleX(1);
-    opacity: 1;
-  }
 }
 
 @keyframes dividerGrow {
@@ -207,17 +170,11 @@ body.page-leaving {
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
   --base-rot: 0deg;
   transform: rotate(var(--base-rot));
-  -webkit-transform: rotate(var(--base-rot));
 
   opacity: 0;
   animation: cardFadeIn 0.6s ease forwards;
-  -webkit-animation: cardFadeIn 0.6s ease forwards;
   transition:
     transform 0.3s ease,
-    box-shadow 0.3s ease,
-    border-color 0.3s ease;
-  -webkit-transition:
-    -webkit-transform 0.3s ease,
     box-shadow 0.3s ease,
     border-color 0.3s ease;
 }
@@ -255,40 +212,21 @@ body.page-leaving {
 
 .grid-top .card:nth-child(1) {
   animation-delay: 0.1s;
-  -webkit-animation-delay: 0.1s;
 }
 .grid-top .card:nth-child(2) {
   animation-delay: 0.2s;
-  -webkit-animation-delay: 0.2s;
 }
 .grid-top .card:nth-child(3) {
   animation-delay: 0.3s;
-  -webkit-animation-delay: 0.3s;
 }
 .grid-bottom .card:nth-child(1) {
   animation-delay: 0.4s;
-  -webkit-animation-delay: 0.4s;
 }
 .grid-bottom .card:nth-child(2) {
   animation-delay: 0.5s;
-  -webkit-animation-delay: 0.5s;
 }
 .grid-bottom .card:nth-child(3) {
   animation-delay: 0.6s;
-  -webkit-animation-delay: 0.6s;
-}
-
-@-webkit-keyframes cardFadeIn {
-  from {
-    opacity: 0;
-    -webkit-transform: rotate(var(--base-rot)) translateY(20px) scale(0.95);
-    transform: rotate(var(--base-rot)) translateY(20px) scale(0.95);
-  }
-  to {
-    opacity: 1;
-    -webkit-transform: rotate(var(--base-rot)) translateY(0) scale(1);
-    transform: rotate(var(--base-rot)) translateY(0) scale(1);
-  }
 }
 
 @keyframes cardFadeIn {
@@ -304,7 +242,6 @@ body.page-leaving {
 
 .card:hover {
   transform: rotate(var(--base-rot)) translateY(-6px) scale(1.02);
-  -webkit-transform: rotate(var(--base-rot)) translateY(-6px) scale(1.02);
   box-shadow:
     0 18px 40px rgba(0, 0, 0, 0.6),
     0 0 0 1px rgba(63, 182, 232, 0.3);
@@ -337,7 +274,6 @@ body.page-leaving {
   top: 17px;
   left: 50%;
   transform: translate(-50%, -50%);
-  -webkit-transform: translate(-50%, -50%);
   width: 10px;
   height: 10px;
   border-radius: 50%;
@@ -354,23 +290,6 @@ body.page-leaving {
     inset 0 0 2px rgba(255, 255, 255, 0.25);
   z-index: 5;
   animation: dotPulse 2.5s ease-in-out infinite;
-  -webkit-animation: dotPulse 2.5s ease-in-out infinite;
-}
-
-@-webkit-keyframes dotPulse {
-  0%,
-  100% {
-    box-shadow:
-      0 2px 4px rgba(0, 0, 0, 0.4),
-      inset 0 0 2px rgba(255, 255, 255, 0.25),
-      0 0 0 0 rgba(63, 182, 232, 0.4);
-  }
-  50% {
-    box-shadow:
-      0 2px 4px rgba(0, 0, 0, 0.4),
-      inset 0 0 2px rgba(255, 255, 255, 0.25),
-      0 0 0 6px rgba(63, 182, 232, 0);
-  }
 }
 
 @keyframes dotPulse {
@@ -463,29 +382,22 @@ body.page-leaving {
     background-color 0.3s ease,
     transform 0.3s ease,
     border-color 0.3s ease;
-  -webkit-transition:
-    background-color 0.3s ease,
-    -webkit-transform 0.3s ease,
-    border-color 0.3s ease;
 }
 
 .card-btn i {
   font-size: 10px;
   line-height: 1;
   transition: transform 0.3s ease;
-  -webkit-transition: -webkit-transform 0.3s ease;
 }
 
 .card-btn:hover {
   background-color: rgba(63, 182, 232, 0.2);
   border-color: #3fb6e8;
   transform: scale(1.15);
-  -webkit-transform: scale(1.15);
 }
 
 .card-btn:hover i {
   transform: translateX(2px);
-  -webkit-transform: translateX(2px);
 }
 
 /* =========================================================
@@ -495,10 +407,6 @@ body.page-leaving {
 .contacts-dialog {
   position: fixed;
   inset: 0;
-  top: 0;
-  right: 0;
-  bottom: 0;
-  left: 0;
   margin: auto;
   width: min(520px, calc(100vw - 48px));
   max-height: calc(100vh - 48px);
@@ -511,46 +419,25 @@ body.page-leaving {
   overflow-y: auto;
   opacity: 0;
   transform: translateY(18px) scale(0.98);
-  -webkit-transform: translateY(18px) scale(0.98);
   transition:
     opacity 0.35s ease,
     transform 0.35s ease;
-  -webkit-transition:
-    opacity 0.35s ease,
-    -webkit-transform 0.35s ease;
 }
 
+/* Лёгкое затемнение вместо тяжёлого backdrop-filter */
 .contacts-dialog::backdrop {
-  background: rgba(7, 10, 16, 0.78);
-  -webkit-backdrop-filter: blur(6px);
-  backdrop-filter: blur(6px);
+  background: rgba(7, 10, 16, 0.88);
 }
 
 .contacts-dialog[open] {
   display: block;
   opacity: 1;
   transform: translateY(0) scale(1);
-  -webkit-transform: translateY(0) scale(1);
   animation: dialogIn 0.35s ease forwards;
-  -webkit-animation: dialogIn 0.35s ease forwards;
 }
 
 .contacts-dialog.is-closing {
   animation: dialogOut 0.25s ease forwards;
-  -webkit-animation: dialogOut 0.25s ease forwards;
-}
-
-@-webkit-keyframes dialogIn {
-  from {
-    opacity: 0;
-    -webkit-transform: translateY(18px) scale(0.98);
-    transform: translateY(18px) scale(0.98);
-  }
-  to {
-    opacity: 1;
-    -webkit-transform: translateY(0) scale(1);
-    transform: translateY(0) scale(1);
-  }
 }
 
 @keyframes dialogIn {
@@ -561,19 +448,6 @@ body.page-leaving {
   to {
     opacity: 1;
     transform: translateY(0) scale(1);
-  }
-}
-
-@-webkit-keyframes dialogOut {
-  from {
-    opacity: 1;
-    -webkit-transform: translateY(0) scale(1);
-    transform: translateY(0) scale(1);
-  }
-  to {
-    opacity: 0;
-    -webkit-transform: translateY(18px) scale(0.98);
-    transform: translateY(18px) scale(0.98);
   }
 }
 
@@ -605,9 +479,6 @@ body.page-leaving {
   cursor: pointer;
   z-index: 10;
   transition:
-    background 0.25s ease,
-    border-color 0.25s ease;
-  -webkit-transition:
     background 0.25s ease,
     border-color 0.25s ease;
   -webkit-tap-highlight-color: transparent;
@@ -656,10 +527,6 @@ body.page-leaving {
     background 0.25s ease,
     border-color 0.25s ease,
     transform 0.25s ease;
-  -webkit-transition:
-    background 0.25s ease,
-    border-color 0.25s ease,
-    -webkit-transform 0.25s ease;
   cursor: pointer;
   font: inherit;
   width: 100%;
@@ -672,7 +539,6 @@ body.page-leaving {
   background: rgba(255, 255, 255, 0.075);
   border-color: rgba(255, 255, 255, 0.18);
   transform: translateY(-2px);
-  -webkit-transform: translateY(-2px);
 }
 
 .contacts-dialog .dialog-link-left {
@@ -741,9 +607,6 @@ body.page-leaving {
   transition:
     border-color 0.25s ease,
     background 0.25s ease;
-  -webkit-transition:
-    border-color 0.25s ease,
-    background 0.25s ease;
   -webkit-appearance: none;
   appearance: none;
 }
@@ -770,7 +633,6 @@ body.page-leaving {
   -webkit-box-shadow: 0 0 0px 1000px #111a24 inset;
   box-shadow: 0 0 0px 1000px #111a24 inset;
   transition: background-color 5000s ease-in-out 0s;
-  -webkit-transition: background-color 5000s ease-in-out 0s;
 }
 
 .contacts-dialog .form-group textarea {
@@ -795,10 +657,6 @@ body.page-leaving {
     background 0.25s ease,
     border-color 0.25s ease,
     transform 0.25s ease;
-  -webkit-transition:
-    background 0.25s ease,
-    border-color 0.25s ease,
-    -webkit-transform 0.25s ease;
   -webkit-tap-highlight-color: transparent;
   touch-action: manipulation;
 }
@@ -807,21 +665,17 @@ body.page-leaving {
   background: rgba(63, 182, 232, 0.25);
   border-color: rgba(63, 182, 232, 0.7);
   transform: translateY(-2px);
-  -webkit-transform: translateY(-2px);
 }
 
 .contacts-dialog .submit-btn:active {
   transform: scale(0.97);
-  -webkit-transform: scale(0.97);
   transition: transform 0.1s ease-out;
-  -webkit-transition: -webkit-transform 0.1s ease-out;
 }
 
 .contacts-dialog .submit-btn:disabled {
   opacity: 0.6;
   cursor: not-allowed;
   transform: none;
-  -webkit-transform: none;
 }
 
 .contacts-dialog .back-btn {
@@ -837,7 +691,6 @@ body.page-leaving {
   padding: 6px 0;
   text-align: left;
   transition: color 0.25s ease;
-  -webkit-transition: color 0.25s ease;
   -webkit-tap-highlight-color: transparent;
   touch-action: manipulation;
 }
@@ -1062,13 +915,5 @@ body.page-leaving {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
-  }
-}
-
-@supports not (
-  (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))
-) {
-  .contacts-dialog::backdrop {
-    background: rgba(7, 10, 16, 0.88);
   }
 }

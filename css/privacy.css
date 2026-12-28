@@ -118,11 +118,8 @@ a:hover {
   border-radius: 12px;
   text-decoration: none;
   transition: all 0.2s ease;
-  -webkit-transition: all 0.2s ease;
   white-space: nowrap;
   cursor: pointer;
-  -webkit-backface-visibility: hidden;
-  backface-visibility: hidden;
 }
 
 .btn-back:hover {
@@ -133,9 +130,7 @@ a:hover {
 
 .btn-back:active {
   transform: scale(0.97);
-  -webkit-transform: scale(0.97);
   transition: transform 0.1s ease-out;
-  -webkit-transition: -webkit-transform 0.1s ease-out;
 }
 
 @media (min-width: 1920px) {
