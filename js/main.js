@@ -1,6 +1,10 @@
+const contactDialog = document.getElementById("contactDialog");
 const emailDialog = document.getElementById("emailDialog");
-const openContactsEmail = document.getElementById("openContactsEmail");
+const openContactsBtn = document.getElementById("openContacts");
+const closeContactsBtn = document.getElementById("closeFormBtn");
+const openEmailBtn = document.getElementById("openEmailForm");
 const closeEmailBtn = document.getElementById("closeEmailBtn");
+const backToContactsBtn = document.getElementById("backToContacts");
 const form = document.getElementById("actualForm");
 
 function showPage() {
@@ -14,47 +18,52 @@ if (document.readyState === "loading") {
 }
 window.addEventListener("load", showPage);
 
-function fitPreviewIframes() {
-  document.querySelectorAll(".card-preview").forEach((preview) => {
-    const iframe = preview.querySelector("iframe");
-    if (!iframe) return;
-    const w = preview.clientWidth;
-    if (!w) return;
-    const scale = w / 1000;
-    iframe.style.setProperty("--preview-scale", scale.toFixed(4));
+// Открыть первое окно (контакты)
+if (openContactsBtn) {
+  openContactsBtn.addEventListener("click", (e) => {
+    e.preventDefault();
+    contactDialog.showModal();
   });
 }
 
-if ("ResizeObserver" in window) {
-  const ro = new ResizeObserver(fitPreviewIframes);
-  document.querySelectorAll(".card-preview").forEach((p) => ro.observe(p));
-} else {
-  window.addEventListener("resize", fitPreviewIframes);
-  window.addEventListener("orientationchange", fitPreviewIframes);
+// Закрыть первое окно по крестику
+if (closeContactsBtn) {
+  closeContactsBtn.addEventListener("click", () => {
+    contactDialog.close();
+  });
 }
 
-window.addEventListener("load", fitPreviewIframes);
-window.addEventListener("resize", fitPreviewIframes);
-window.addEventListener("orientationchange", fitPreviewIframes);
-if (document.readyState === "loading") {
-  document.addEventListener("DOMContentLoaded", fitPreviewIframes);
-} else {
-  fitPreviewIframes();
+// Закрыть первое окно при клике по фону
+if (contactDialog) {
+  contactDialog.addEventListener("click", (e) => {
+    const rect = contactDialog.getBoundingClientRect();
+    if (
+      e.clientX < rect.left ||
+      e.clientX > rect.right ||
+      e.clientY < rect.top ||
+      e.clientY > rect.bottom
+    ) {
+      contactDialog.close();
+    }
+  });
 }
 
-if (openContactsEmail) {
-  openContactsEmail.addEventListener("click", (e) => {
-    e.preventDefault();
+// Открыть второе окно (форма) по клику на Email
+if (openEmailBtn) {
+  openEmailBtn.addEventListener("click", () => {
+    contactDialog.close();
     emailDialog.showModal();
   });
 }
 
+// Закрыть второе окно по крестику
 if (closeEmailBtn) {
   closeEmailBtn.addEventListener("click", () => {
     emailDialog.close();
   });
 }
 
+// Закрыть второе окно при клике по фону
 if (emailDialog) {
   emailDialog.addEventListener("click", (e) => {
     const rect = emailDialog.getBoundingClientRect();
@@ -69,10 +78,24 @@ if (emailDialog) {
   });
 }
 
+// Плавный возврат к первому окну
+if (backToContactsBtn) {
+  backToContactsBtn.addEventListener("click", () => {
+    emailDialog.classList.add("is-closing");
+    setTimeout(() => {
+      emailDialog.close();
+      emailDialog.classList.remove("is-closing");
+      contactDialog.showModal();
+    }, 250);
+  });
+}
+
+// Плавный уход при клике по ссылке
 document.querySelectorAll("a[href]").forEach((link) => {
   link.addEventListener("click", (e) => {
     const href = link.getAttribute("href");
     if (!href || href.startsWith("#") || href.startsWith("http")) return;
+    if (link.id === "openContacts") return;
     e.preventDefault();
     document.body.classList.add("page-leaving");
     setTimeout(() => {
@@ -81,7 +104,7 @@ document.querySelectorAll("a[href]").forEach((link) => {
   });
 });
 
-/* Отправка формы через Formspree */
+// Отправка формы через Formspree
 if (form) {
   form.addEventListener("submit", async (e) => {
     e.preventDefault();

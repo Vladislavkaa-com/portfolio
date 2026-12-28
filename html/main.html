@@ -15,82 +15,32 @@
     <div class="board">
       <div class="container-inner">
         <div class="grid grid-top">
-          <div class="card card-top card-contacts">
+          <!-- Контакты -->
+          <div class="card card-top">
             <div class="card-title">Контакты</div>
-            <p class="card-subtitle contacts-sub">
-              Открыта к удаленной работе и первым задачам
-            </p>
-
-            <div class="contacts-links">
-              <a
-                class="contacts-link"
-                href="https://t.me/Vlada279"
-                target="_blank"
-                rel="noopener"
-              >
-                <span class="contacts-link-left">
-                  <span class="contacts-link-icon">
-                    <i class="bi bi-send"></i>
-                  </span>
-                  <span class="contacts-link-label">Telegram</span>
-                </span>
-                <span class="contacts-link-arrow">
-                  <i class="bi bi-arrow-right"></i>
-                </span>
-              </a>
-
-              <button
-                class="contacts-link"
-                id="openContactsEmail"
-                type="button"
-              >
-                <span class="contacts-link-left">
-                  <span class="contacts-link-icon">
-                    <i class="bi bi-envelope"></i>
-                  </span>
-                  <span class="contacts-link-label">Email</span>
-                </span>
-                <span class="contacts-link-arrow">
-                  <i class="bi bi-arrow-right"></i>
-                </span>
-              </button>
-            </div>
+            <a href="#" class="card-btn" id="openContacts"
+              ><i class="bi bi-arrow-right"></i
+            ></a>
           </div>
 
           <!-- Обо мне -->
           <div class="card card-top">
             <a href="about.html" class="card-link">
               <div class="card-title">Обо мне</div>
-              <div class="card-preview">
-                <iframe
-                  src="about.html"
-                  loading="lazy"
-                  tabindex="-1"
-                  aria-hidden="true"
-                ></iframe>
-                <span class="card-preview-arrow">
-                  <i class="bi bi-arrow-right"></i>
-                </span>
-              </div>
             </a>
+            <a href="about.html" class="card-btn"
+              ><i class="bi bi-arrow-right"></i
+            ></a>
           </div>
 
           <!-- Политика -->
           <div class="card card-top">
             <a href="privacy.html" class="card-link">
               <div class="card-title">Политика<br />конфиденциальности</div>
-              <div class="card-preview">
-                <iframe
-                  src="privacy.html"
-                  loading="lazy"
-                  tabindex="-1"
-                  aria-hidden="true"
-                ></iframe>
-                <span class="card-preview-arrow">
-                  <i class="bi bi-arrow-right"></i>
-                </span>
-              </div>
             </a>
+            <a href="privacy.html" class="card-btn"
+              ><i class="bi bi-arrow-right"></i
+            ></a>
           </div>
         </div>
 
@@ -147,7 +97,48 @@
       </div>
     </div>
 
-    <!-- Только форма «Связь со мной» -->
+    <!-- Модальное окно 1: Контакты -->
+    <dialog id="contactDialog" class="contacts-dialog">
+      <button id="closeFormBtn" class="dialog-close" aria-label="Закрыть">
+        ✕
+      </button>
+
+      <h2 class="dialog-title">Контакты</h2>
+      <p class="dialog-subtitle">Открыта к удаленной работе и первым задачам</p>
+
+      <div class="dialog-links">
+        <a
+          class="dialog-link"
+          href="https://t.me/Vlada279"
+          target="_blank"
+          rel="noopener"
+        >
+          <span class="dialog-link-left">
+            <span class="dialog-link-icon">
+              <i class="bi bi-send"></i>
+            </span>
+            <span class="dialog-link-label">Telegram</span>
+          </span>
+          <span class="dialog-link-arrow">
+            <i class="bi bi-arrow-right"></i>
+          </span>
+        </a>
+
+        <button class="dialog-link" id="openEmailForm" type="button">
+          <span class="dialog-link-left">
+            <span class="dialog-link-icon">
+              <i class="bi bi-envelope"></i>
+            </span>
+            <span class="dialog-link-label">Email</span>
+          </span>
+          <span class="dialog-link-arrow">
+            <i class="bi bi-arrow-right"></i>
+          </span>
+        </button>
+      </div>
+    </dialog>
+
+    <!-- Модальное окно 2: Форма -->
     <dialog id="emailDialog" class="contacts-dialog email-dialog">
       <button id="closeEmailBtn" class="dialog-close" aria-label="Закрыть">
         ✕
@@ -195,6 +186,10 @@
           Отправить сообщение <span class="bi bi-arrow-right"></span>
         </button>
       </form>
+
+      <button type="button" class="back-btn" id="backToContacts">
+        <i class="bi bi-arrow-left"></i> Назад к контактам
+      </button>
     </dialog>
 
     <script src="../js/main.js"></script>
