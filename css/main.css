@@ -4,16 +4,43 @@
   padding: 0;
 }
 
-html,
-body {
+html {
   width: 100%;
-  min-height: 100vh;
+  height: 100%;
   overflow: hidden;
+  scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
 }
 
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #070c13;
+  border-left: 1px solid #0f1b2b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #1d385d 0%, #2b6ca3 50%, #43d3f7 100%);
+  border-radius: 999px;
+  border: 2px solid #070c13;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #2b6ca3 0%, #43d3f7 55%, #7ce4ff 100%);
+}
+
+::-webkit-scrollbar-corner {
+  background: #070c13;
+}
+
 body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
   background-color: #0a0c12;
   font-family:
     "Inter",
@@ -21,7 +48,6 @@ body {
     BlinkMacSystemFont,
     sans-serif;
   color: #ffffff;
-  overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   -webkit-tap-highlight-color: transparent;
@@ -36,9 +62,6 @@ body {
   -webkit-transition:
     opacity 0.5s ease,
     -webkit-transform 0.5s ease;
-  will-change: opacity, transform;
-  -webkit-backface-visibility: hidden;
-  backface-visibility: hidden;
 }
 
 body.page-loaded {
@@ -55,7 +78,7 @@ body.page-leaving {
 
 .board {
   width: calc(100% - 60px);
-  min-height: calc(100vh - 60px);
+  height: calc(100dvh - 60px);
   margin: 30px;
   background-color: #0b121c;
   border: 1px solid rgba(30, 51, 72, 0.6);
@@ -73,15 +96,13 @@ body.page-leaving {
   display: flex;
   align-items: center;
   justify-content: center;
+  overflow: hidden;
 
   opacity: 0;
   transform: scale(0.98);
   -webkit-transform: scale(0.98);
   animation: boardFadeIn 0.8s ease forwards;
   -webkit-animation: boardFadeIn 0.8s ease forwards;
-  will-change: opacity, transform;
-  -webkit-backface-visibility: hidden;
-  backface-visibility: hidden;
 }
 
 @-webkit-keyframes boardFadeIn {
@@ -125,6 +146,7 @@ body.page-leaving {
 
 .grid-top {
   margin-top: 20px;
+  align-items: stretch;
 }
 
 .divider {
@@ -144,7 +166,6 @@ body.page-leaving {
   -webkit-transform: scaleX(0);
   animation: dividerGrow 0.8s ease forwards;
   -webkit-animation: dividerGrow 0.8s ease forwards;
-  will-change: opacity, transform;
 }
 
 @-webkit-keyframes dividerGrow {
@@ -199,9 +220,138 @@ body.page-leaving {
     -webkit-transform 0.3s ease,
     box-shadow 0.3s ease,
     border-color 0.3s ease;
-  will-change: transform, opacity;
-  -webkit-backface-visibility: hidden;
-  backface-visibility: hidden;
+}
+
+.card-top {
+  max-width: 250px;
+  min-height: 150px;
+  padding: 26px 18px 22px;
+  align-items: stretch;
+  text-align: left;
+}
+
+.card-top .card-title {
+  margin-bottom: 0;
+  font-size: 16px;
+  line-height: 1.3;
+}
+
+.card-top .card-link {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+  width: 100%;
+  flex: 1 1 auto;
+}
+
+.card-top .card-preview {
+  height: 112px;
+  margin-top: 12px;
+}
+
+.card-top .card-preview-arrow {
+  width: 28px;
+  height: 28px;
+}
+
+.card-top .card-preview-arrow i {
+  font-size: 12px;
+}
+
+.card-contacts {
+  justify-content: flex-start;
+  gap: 0;
+}
+
+.card-contacts .card-title {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 4px;
+  letter-spacing: 5%;
+}
+
+.card-contacts .contacts-sub {
+  font-size: 11.5px;
+  line-height: 1.35;
+  color: rgba(255, 255, 255, 0.62);
+  margin: 0 0 12px;
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.contacts-links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.contacts-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 10px;
+  color: #ffffff;
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 9px;
+  font: inherit;
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease;
+  -webkit-transition:
+    background 0.25s ease,
+    border-color 0.25s ease,
+    -webkit-transform 0.25s ease;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+.contacts-link:hover {
+  background: rgba(255, 255, 255, 0.075);
+  border-color: rgba(63, 182, 232, 0.45);
+  transform: translateY(-1px);
+  -webkit-transform: translateY(-1px);
+}
+
+.contacts-link-left {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.contacts-link-icon {
+  width: 24px;
+  height: 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 6px;
+}
+
+.contacts-link-label {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.contacts-link-arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.85);
 }
 
 .grid-top .card:nth-child(1) {
@@ -306,7 +456,6 @@ body.page-leaving {
   z-index: 5;
   animation: dotPulse 2.5s ease-in-out infinite;
   -webkit-animation: dotPulse 2.5s ease-in-out infinite;
-  will-change: box-shadow;
 }
 
 @-webkit-keyframes dotPulse {
@@ -375,6 +524,173 @@ body.page-leaving {
   overflow-wrap: break-word;
 }
 
+.card-link {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  position: relative;
+  z-index: 3;
+  flex: 1 1 auto;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+.card-link:hover .card-title {
+  color: #3fb6e8;
+}
+
+.card-link:focus-visible {
+  outline: 2px solid rgba(63, 182, 232, 0.6);
+  outline-offset: 4px;
+  border-radius: 8px;
+}
+
+.card-preview {
+  position: relative;
+  width: 100%;
+  height: 120px;
+  margin-top: 14px;
+  border-radius: 10px;
+  overflow: hidden;
+  pointer-events: none;
+
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(15, 27, 43, 0.45);
+  -webkit-backdrop-filter: blur(10px) saturate(140%);
+  backdrop-filter: blur(10px) saturate(140%);
+
+  box-shadow:
+    0 10px 26px rgba(0, 0, 0, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.22),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.35),
+    0 0 0 1px rgba(63, 182, 232, 0.12);
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+  -webkit-transition:
+    -webkit-transform 0.35s ease,
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+}
+
+.card-preview iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1000px;
+  height: 900px;
+  border: 0;
+  transform: scale(var(--preview-scale, 0.21));
+  transform-origin: top left;
+  -webkit-transform: scale(var(--preview-scale, 0.21));
+  -webkit-transform-origin: top left;
+  pointer-events: none;
+  filter: blur(1.2px) saturate(0.95) brightness(0.92);
+  transition: filter 0.35s ease;
+  -webkit-transition: filter 0.35s ease;
+}
+
+.card-preview::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background:
+    linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.22) 0%,
+      rgba(255, 255, 255, 0.06) 28%,
+      rgba(255, 255, 255, 0) 55%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(10, 12, 18, 0) 55%,
+      rgba(10, 12, 18, 0.55) 100%
+    );
+  mix-blend-mode: screen;
+}
+
+.card-preview::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  border-radius: inherit;
+  box-shadow: inset 0 0 18px rgba(63, 182, 232, 0.18);
+}
+
+.card-preview-arrow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  -webkit-transform: translate(-50%, -50%);
+  z-index: 3;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  background: rgba(15, 27, 43, 0.55);
+  -webkit-backdrop-filter: blur(8px) saturate(140%);
+  backdrop-filter: blur(8px) saturate(140%);
+  box-shadow:
+    0 8px 20px rgba(0, 0, 0, 0.5),
+    inset 0 1px 0 rgba(255, 255, 255, 0.35);
+
+  pointer-events: none;
+  transition:
+    transform 0.3s ease,
+    background-color 0.3s ease,
+    border-color 0.3s ease;
+  -webkit-transition:
+    -webkit-transform 0.3s ease,
+    background-color 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.card-preview-arrow i {
+  font-size: 14px;
+  line-height: 1;
+  transition: transform 0.3s ease;
+  -webkit-transition: -webkit-transform 0.3s ease;
+}
+
+.card-link:hover .card-preview {
+  transform: translateY(-2px);
+  border-color: rgba(63, 182, 232, 0.55);
+  box-shadow:
+    0 16px 34px rgba(0, 0, 0, 0.55),
+    inset 0 1px 0 rgba(255, 255, 255, 0.28),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.35),
+    0 0 0 1px rgba(63, 182, 232, 0.35);
+}
+
+.card-link:hover .card-preview iframe {
+  filter: blur(0) saturate(1) brightness(1);
+}
+
+.card-link:hover .card-preview-arrow {
+  background-color: rgba(63, 182, 232, 0.35);
+  border-color: #3fb6e8;
+  transform: translate(-50%, -50%) scale(1.12);
+  -webkit-transform: translate(-50%, -50%) scale(1.12);
+}
+
+.card-link:hover .card-preview-arrow i {
+  transform: translateX(2px);
+  -webkit-transform: translateX(2px);
+}
+
 .card-btn {
   position: absolute;
   bottom: 16px;
@@ -397,9 +713,6 @@ body.page-leaving {
     background-color 0.3s ease,
     -webkit-transform 0.3s ease,
     border-color 0.3s ease;
-  will-change: transform;
-  -webkit-backface-visibility: hidden;
-  backface-visibility: hidden;
 }
 
 .card-btn i {
@@ -447,9 +760,6 @@ body.page-leaving {
   -webkit-transition:
     opacity 0.35s ease,
     -webkit-transform 0.35s ease;
-  will-change: opacity, transform;
-  -webkit-backface-visibility: hidden;
-  backface-visibility: hidden;
 }
 
 .contacts-dialog::backdrop {
@@ -465,11 +775,6 @@ body.page-leaving {
   -webkit-transform: translateY(0) scale(1);
   animation: dialogIn 0.35s ease forwards;
   -webkit-animation: dialogIn 0.35s ease forwards;
-}
-
-.contacts-dialog.is-closing {
-  animation: dialogOut 0.25s ease forwards;
-  -webkit-animation: dialogOut 0.25s ease forwards;
 }
 
 @-webkit-keyframes dialogIn {
@@ -493,30 +798,6 @@ body.page-leaving {
   to {
     opacity: 1;
     transform: translateY(0) scale(1);
-  }
-}
-
-@-webkit-keyframes dialogOut {
-  from {
-    opacity: 1;
-    -webkit-transform: translateY(0) scale(1);
-    transform: translateY(0) scale(1);
-  }
-  to {
-    opacity: 0;
-    -webkit-transform: translateY(18px) scale(0.98);
-    transform: translateY(18px) scale(0.98);
-  }
-}
-
-@keyframes dialogOut {
-  from {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-  }
-  to {
-    opacity: 0;
-    transform: translateY(18px) scale(0.98);
   }
 }
 
@@ -565,82 +846,6 @@ body.page-leaving {
   font-size: 15px;
   line-height: 1.5;
   color: rgba(255, 255, 255, 0.62);
-}
-
-.contacts-dialog .dialog-links {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-
-.contacts-dialog .dialog-link {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  padding: 16px 18px;
-  color: #ffffff;
-  text-decoration: none;
-  background: rgba(255, 255, 255, 0.035);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  border-radius: 12px;
-  transition:
-    background 0.25s ease,
-    border-color 0.25s ease,
-    transform 0.25s ease;
-  -webkit-transition:
-    background 0.25s ease,
-    border-color 0.25s ease,
-    -webkit-transform 0.25s ease;
-  cursor: pointer;
-  font: inherit;
-  width: 100%;
-  text-align: left;
-  -webkit-tap-highlight-color: transparent;
-  touch-action: manipulation;
-  will-change: transform;
-  -webkit-backface-visibility: hidden;
-  backface-visibility: hidden;
-}
-
-.contacts-dialog .dialog-link:hover {
-  background: rgba(255, 255, 255, 0.075);
-  border-color: rgba(255, 255, 255, 0.18);
-  transform: translateY(-2px);
-  -webkit-transform: translateY(-2px);
-}
-
-.contacts-dialog .dialog-link-left {
-  display: inline-flex;
-  align-items: center;
-  gap: 14px;
-}
-
-.contacts-dialog .dialog-link-icon {
-  width: 40px;
-  height: 40px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 20px;
-  color: #ffffff;
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  border-radius: 10px;
-}
-
-.contacts-dialog .dialog-link-label {
-  font-size: 17px;
-  font-weight: 500;
-  letter-spacing: 0.01em;
-}
-
-.contacts-dialog .dialog-link-arrow {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 20px;
-  color: rgba(255, 255, 255, 0.85);
 }
 
 .contacts-dialog .contact-form {
@@ -736,9 +941,6 @@ body.page-leaving {
     -webkit-transform 0.25s ease;
   -webkit-tap-highlight-color: transparent;
   touch-action: manipulation;
-  will-change: transform;
-  -webkit-backface-visibility: hidden;
-  backface-visibility: hidden;
 }
 
 .contacts-dialog .submit-btn:hover {
@@ -762,172 +964,219 @@ body.page-leaving {
   -webkit-transform: none;
 }
 
-.contacts-dialog .back-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  margin-top: 16px;
-  background: transparent;
-  border: none;
-  color: rgba(255, 255, 255, 0.6);
-  font-size: 14px;
-  cursor: pointer;
-  padding: 6px 0;
-  text-align: left;
-  transition: color 0.25s ease;
-  -webkit-transition: color 0.25s ease;
-  -webkit-tap-highlight-color: transparent;
-  touch-action: manipulation;
-}
-
-.contacts-dialog .back-btn:hover {
-  color: #ffffff;
-}
-
-/* =========================================================
-   АДАПТАЦИЯ: ПЕРЕНОС ЗАМЕТОК, ДОСКА, МОДАЛКИ
-   ========================================================= */
-
-/* Планшеты: 2 колонки */
 @media (max-width: 1024px) {
+  html {
+    height: auto;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #2b6ca3 #070c13;
+  }
+
+  body {
+    height: auto;
+    min-height: 100dvh;
+    overflow-y: visible;
+  }
+
+  .board {
+    width: calc(100% - 40px);
+    height: auto;
+    min-height: calc(100dvh - 40px);
+    margin: 20px;
+    padding: 24px;
+    overflow: visible;
+  }
+
   .grid {
     grid-template-columns: repeat(2, 1fr);
     gap: 28px;
   }
-  .board {
-    width: calc(100% - 40px);
-    min-height: calc(100vh - 40px);
-    margin: 20px;
-    padding: 24px;
-  }
+
   .container-inner {
     gap: 44px;
   }
 }
 
-/* Телефоны: 1 колонка */
 @media (max-width: 640px) {
   .grid {
     grid-template-columns: 1fr;
     gap: 22px;
   }
+
   .grid-top {
     margin-top: 8px;
   }
+
   .board {
     width: calc(100% - 24px);
-    min-height: calc(100vh - 24px);
+    min-height: calc(100dvh - 24px);
     margin: 12px;
     padding: 20px 16px;
     background-size: 22px 22px;
   }
+
   .container-inner {
     gap: 32px;
   }
+
   .card {
     max-width: 100%;
     min-height: auto;
     padding: 26px 20px 26px;
   }
+
+  .card-top {
+    max-width: 100%;
+    padding: 24px 18px 22px;
+  }
+
+  .card-top .card-preview {
+    height: 140px;
+  }
+
   .card-desc {
     max-width: 100%;
     font-size: 13px;
     line-height: 1.55;
   }
+
   .card-title {
     font-size: 17px;
   }
+
   .card-subtitle {
     font-size: 14px;
   }
+
   .card-btn {
     bottom: 14px;
     right: 14px;
     width: 26px;
     height: 26px;
   }
+
+  .card-preview {
+    height: 150px;
+  }
+
+  .card-contacts .card-title {
+    font-size: 17px;
+  }
+
+  .contacts-link {
+    padding: 10px 12px;
+  }
+
+  .contacts-link-label {
+    font-size: 13px;
+  }
+
+  .contacts-link-icon {
+    width: 28px;
+    height: 28px;
+    font-size: 14px;
+  }
+
+  .contacts-link-arrow {
+    font-size: 13px;
+  }
+
   .contacts-dialog {
     width: calc(100vw - 24px);
     max-height: calc(100vh - 24px);
     padding: 28px 20px 24px;
     border-radius: 16px;
   }
+
   .contacts-dialog .dialog-title {
     font-size: 24px;
   }
+
   .contacts-dialog .dialog-subtitle {
     font-size: 14px;
     margin-bottom: 20px;
   }
-  .contacts-dialog .dialog-link {
-    padding: 14px;
-  }
-  .contacts-dialog .dialog-link-label {
-    font-size: 15px;
-  }
-  .contacts-dialog .dialog-link-icon {
-    width: 36px;
-    height: 36px;
-    font-size: 18px;
-  }
 }
 
-/* Маленькие телефоны */
 @media (max-width: 400px) {
   .board {
     width: calc(100% - 16px);
-    min-height: calc(100vh - 16px);
+    min-height: calc(100dvh - 16px);
     margin: 8px;
     padding: 16px 12px;
     background-size: 20px 20px;
   }
+
   .container-inner {
     gap: 26px;
   }
+
   .grid {
     gap: 18px;
   }
+
   .card {
     padding: 22px 16px 22px;
     border-radius: 12px;
   }
+
+  .card-top {
+    padding: 20px 14px 20px;
+  }
+
+  .card-top .card-preview {
+    height: 120px;
+  }
+
   .card-title {
     font-size: 16px;
   }
+
   .card-desc {
     font-size: 12.5px;
   }
+
+  .card-preview {
+    height: 130px;
+  }
+
+  .contacts-link {
+    padding: 8px 10px;
+  }
+
+  .contacts-link-label {
+    font-size: 12px;
+  }
+
   .contacts-dialog {
     width: calc(100vw - 16px);
     max-height: calc(100vh - 16px);
     padding: 24px 16px 20px;
   }
+
   .contacts-dialog .dialog-title {
     font-size: 21px;
   }
-  .contacts-dialog .dialog-link {
-    padding: 12px;
-  }
-  .contacts-dialog .dialog-link-label {
-    font-size: 14px;
-  }
 }
 
-/* Ландшафт на телефонах */
 @media (max-height: 500px) and (orientation: landscape) {
   .board {
     padding: 16px;
   }
+
   .container-inner {
     gap: 24px;
   }
+
   .grid {
     grid-template-columns: repeat(2, 1fr);
     gap: 18px;
   }
+
   .card {
     min-height: auto;
   }
+
   .contacts-dialog {
     padding: 24px 20px;
   }

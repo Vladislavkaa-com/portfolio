@@ -15,25 +15,82 @@
     <div class="board">
       <div class="container-inner">
         <div class="grid grid-top">
-          <div class="card">
+          <div class="card card-top card-contacts">
             <div class="card-title">Контакты</div>
-            <a href="#" class="card-btn" id="openContacts"
-              ><i class="bi bi-arrow-right"></i
-            ></a>
+            <p class="card-subtitle contacts-sub">
+              Открыта к удаленной работе и первым задачам
+            </p>
+
+            <div class="contacts-links">
+              <a
+                class="contacts-link"
+                href="https://t.me/Vlada279"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="contacts-link-left">
+                  <span class="contacts-link-icon">
+                    <i class="bi bi-send"></i>
+                  </span>
+                  <span class="contacts-link-label">Telegram</span>
+                </span>
+                <span class="contacts-link-arrow">
+                  <i class="bi bi-arrow-right"></i>
+                </span>
+              </a>
+
+              <button
+                class="contacts-link"
+                id="openContactsEmail"
+                type="button"
+              >
+                <span class="contacts-link-left">
+                  <span class="contacts-link-icon">
+                    <i class="bi bi-envelope"></i>
+                  </span>
+                  <span class="contacts-link-label">Email</span>
+                </span>
+                <span class="contacts-link-arrow">
+                  <i class="bi bi-arrow-right"></i>
+                </span>
+              </button>
+            </div>
           </div>
 
-          <div class="card">
-            <div class="card-title">Обо мне</div>
-            <a href="about.html" class="card-btn"
-              ><i class="bi bi-arrow-right"></i
-            ></a>
+          <!-- Обо мне -->
+          <div class="card card-top">
+            <a href="about.html" class="card-link">
+              <div class="card-title">Обо мне</div>
+              <div class="card-preview">
+                <iframe
+                  src="about.html"
+                  loading="lazy"
+                  tabindex="-1"
+                  aria-hidden="true"
+                ></iframe>
+                <span class="card-preview-arrow">
+                  <i class="bi bi-arrow-right"></i>
+                </span>
+              </div>
+            </a>
           </div>
 
-          <div class="card">
-            <div class="card-title">Политика<br />конфиденциальности</div>
-            <a href="privacy.html" class="card-btn"
-              ><i class="bi bi-arrow-right"></i
-            ></a>
+          <!-- Политика -->
+          <div class="card card-top">
+            <a href="privacy.html" class="card-link">
+              <div class="card-title">Политика<br />конфиденциальности</div>
+              <div class="card-preview">
+                <iframe
+                  src="privacy.html"
+                  loading="lazy"
+                  tabindex="-1"
+                  aria-hidden="true"
+                ></iframe>
+                <span class="card-preview-arrow">
+                  <i class="bi bi-arrow-right"></i>
+                </span>
+              </div>
+            </a>
           </div>
         </div>
 
@@ -41,41 +98,47 @@
 
         <div class="grid grid-bottom">
           <div class="card">
-            <div class="card-title">AERIS</div>
-            <div class="card-subtitle">Swiss Editorial</div>
-            <div class="card-desc">
-              Хотелось показать парфюм как невесомость — швейцарский стиль с
-              типографикой и воздухом держит легкость. Крупный заголовок,
-              спокойная палитра и фактуры стекла и камня добавляют глубину.
-            </div>
+            <a href="swiss.html" class="card-link">
+              <div class="card-title">AERIS</div>
+              <div class="card-subtitle">Swiss Editorial</div>
+              <div class="card-desc">
+                Хотелось показать парфюм как невесомость — швейцарский стиль с
+                типографикой и воздухом держит легкость. Крупный заголовок,
+                спокойная палитра и фактуры стекла и камня добавляют глубину.
+              </div>
+            </a>
             <a href="swiss.html" class="card-btn"
               ><i class="bi bi-arrow-right"></i
             ></a>
           </div>
 
           <div class="card">
-            <div class="card-title">DRUM RIOT</div>
-            <div class="card-subtitle">Neo Brutalism</div>
-            <div class="card-desc">
-              Хотелось, чтобы школа барабанов воспринималась доступно и без
-              пафоса — нео-брутализм с его громкой типографикой и прямотой как
-              раз это и передает, снимая страх и задавая ритм. Круглый шрифт,
-              жёлтые акценты и ч/б фото рук с палочками усиливают энергию.
-            </div>
+            <a href="brutalism.html" class="card-link">
+              <div class="card-title">DRUM RIOT</div>
+              <div class="card-subtitle">Neo Brutalism</div>
+              <div class="card-desc">
+                Хотелось, чтобы школа барабанов воспринималась доступно и без
+                пафоса — нео-брутализм с его громкой типографикой и прямотой как
+                раз это и передает, снимая страх и задавая ритм. Круглый шрифт,
+                жёлтые акценты и ч/б фото рук с палочками усиливают энергию.
+              </div>
+            </a>
             <a href="brutalism.html" class="card-btn"
               ><i class="bi bi-arrow-right"></i
             ></a>
           </div>
 
           <div class="card">
-            <div class="card-title">MONOLITH ESTATE</div>
-            <div class="card-subtitle">Conversion Minimalism</div>
-            <div class="card-desc">
-              Задача была показать премиальную недвижимость и вызвать доверие —
-              минимализм с его спокойной сеткой и воздухом убирает лишнее и
-              держит фокус на объектах и этапах сделки. Понятные блоки,
-              спокойные цвета и аккуратные CTA выстраивают логику.
-            </div>
+            <a href="minimalism.html" class="card-link">
+              <div class="card-title">MONOLITH ESTATE</div>
+              <div class="card-subtitle">Conversion Minimalism</div>
+              <div class="card-desc">
+                Задача была показать премиальную недвижимость и вызвать доверие
+                — минимализм с его спокойной сеткой и воздухом убирает лишнее и
+                держит фокус на объектах и этапах сделки. Понятные блоки,
+                спокойные цвета и аккуратные CTA выстраивают логику.
+              </div>
+            </a>
             <a href="minimalism.html" class="card-btn"
               ><i class="bi bi-arrow-right"></i
             ></a>
@@ -84,46 +147,7 @@
       </div>
     </div>
 
-    <dialog id="contactDialog" class="contacts-dialog">
-      <button id="closeFormBtn" class="dialog-close" aria-label="Закрыть">
-        ✕
-      </button>
-
-      <h2 class="dialog-title">Контакты</h2>
-      <p class="dialog-subtitle">Открыта к удаленной работе и первым задачам</p>
-
-      <div class="dialog-links">
-        <a
-          class="dialog-link"
-          href="https://t.me/Vlada279"
-          target="_blank"
-          rel="noopener"
-        >
-          <span class="dialog-link-left">
-            <span class="dialog-link-icon">
-              <i class="bi bi-send"></i>
-            </span>
-            <span class="dialog-link-label">Telegram</span>
-          </span>
-          <span class="dialog-link-arrow">
-            <i class="bi bi-arrow-right"></i>
-          </span>
-        </a>
-
-        <button class="dialog-link" id="openEmailForm" type="button">
-          <span class="dialog-link-left">
-            <span class="dialog-link-icon">
-              <i class="bi bi-envelope"></i>
-            </span>
-            <span class="dialog-link-label">Email</span>
-          </span>
-          <span class="dialog-link-arrow">
-            <i class="bi bi-arrow-right"></i>
-          </span>
-        </button>
-      </div>
-    </dialog>
-
+    <!-- Только форма «Связь со мной» -->
     <dialog id="emailDialog" class="contacts-dialog email-dialog">
       <button id="closeEmailBtn" class="dialog-close" aria-label="Закрыть">
         ✕
@@ -165,17 +189,12 @@
           ></textarea>
         </div>
 
-        <!-- Защита от спама -->
         <input type="text" name="_gotcha" style="display: none" />
 
         <button type="submit" class="submit-btn">
           Отправить сообщение <span class="bi bi-arrow-right"></span>
         </button>
       </form>
-
-      <button type="button" class="back-btn" id="backToContacts">
-        <i class="bi bi-arrow-left"></i> Назад к контактам
-      </button>
     </dialog>
 
     <script src="../js/main.js"></script>
