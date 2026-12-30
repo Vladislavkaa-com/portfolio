@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      rel="shortcut icon"
+      href="../../img/favicon.png"
+      type="image/x-icon"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../../css/presentation/minimalism.css" />
+    <title>Monolith Estate — Презентация проекта</title>
+  </head>
+  <body>
+    <header class="header">
+      <a
+        class="logo"
+        href="../main.html"
+        aria-label="Monolith Estate — в портфолио"
+      >
+        <img src="../../img/minimalism/logo.svg" alt="" class="logo-icon" />
+        <span class="logo-text">monolith<br />estate</span>
+      </a>
+      <nav class="nav" aria-label="Навигация по презентации">
+        <a href="#concept">Идея</a>
+        <a href="#typography">Шрифт</a>
+        <a href="#colors">Цвета</a>
+        <a href="#layout">Сетка</a>
+        <a href="#components">Элементы</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-ghost" href="../main.html">
+          <span>В портфолио</span>
+        </a>
+        <a class="btn" href="../minimalism.html">
+          <span>Смотреть работу</span>
+          <i class="bi bi-arrow-right-short"></i>
+        </a>
+      </div>
+      <details class="mobile-menu">
+        <summary aria-label="Открыть меню">
+          <span></span><span></span><span></span>
+        </summary>
+        <nav>
+          <a href="#concept">Идея</a>
+          <a href="#typography">Шрифт</a>
+          <a href="#colors">Цвета</a>
+          <a href="#layout">Сетка</a>
+          <a href="#components">Элементы</a>
+          <a href="../main.html">В портфолио</a>
+          <a href="../minimalism.html">Смотреть работу</a>
+        </nav>
+      </details>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero container">
+        <div class="hero-content">
+          <a class="back-link" href="../main.html">
+            <i class="bi bi-arrow-left-short"></i>
+            <span>Вернуться в портфолио</span>
+          </a>
+          <h1>Monolith Estate<br />Презентация<br />проекта</h1>
+          <p>
+            Коротко о том, как устроен макет: идея, шрифт, цвета, сетка,
+            элементы и адаптив.
+          </p>
+          <div class="hero-actions">
+            <a class="btn" href="../minimalism.html">
+              <span>Перейти к работе</span>
+              <i class="bi bi-arrow-right-short"></i>
+            </a>
+            <a class="btn btn-ghost" href="../main.html">
+              <span>В портфолио</span>
+            </a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img
+            src="../../img/coverMinimalism.jpg"
+            alt="Превью проекта Monolith Estate"
+          />
+        </div>
+      </section>
+
+      <!-- CONCEPT -->
+      <section class="section container reveal" id="concept">
+        <span class="subtitle">01 — идея</span>
+        <h2>Минимализм и доверие</h2>
+        <div class="two-col">
+          <div>
+            <p class="lead">
+              Задача — показать премиальную недвижимость без лишнего шума. Макет
+              строится на воздухе, крупном шрифте и спокойных цветах.
+            </p>
+            <p>
+              Главный акцент — на архитектурных рендерах и понятной иерархии.
+              Интерфейс не спорит с объектами, а помогает: сначала эмоция от
+              фото, потом факты и цена.
+            </p>
+          </div>
+          <ul class="principles">
+            <li>
+              <span class="check"><i class="bi bi-check-lg"></i></span>Много
+              воздуха и крупные отступы
+            </li>
+            <li>
+              <span class="check"><i class="bi bi-check-lg"></i></span>Один
+              акцентный цвет
+            </li>
+            <li>
+              <span class="check"><i class="bi bi-check-lg"></i></span>Крупный
+              шрифт Manrope
+            </li>
+            <li>
+              <span class="check"><i class="bi bi-check-lg"></i></span>Мягкие
+              радиусы и тени
+            </li>
+            <li>
+              <span class="check"><i class="bi bi-check-lg"></i></span>Плавные
+              появления блоков
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- TYPOGRAPHY -->
+      <section class="section bg-light reveal" id="typography">
+        <div class="container">
+          <span class="subtitle">02 — шрифт</span>
+          <h2>Manrope: просто и читаемо</h2>
+          <p class="section-lead">
+            Один шрифт на весь сайт. Разные насыщенности — для текста, подписей
+            и крупных заголовков.
+          </p>
+
+          <div class="type-scale">
+            <div class="type-row">
+              <span class="type-label">Заголовок H1 · 800</span>
+              <p class="type-sample type-h1">Премиальная недвижимость</p>
+            </div>
+            <div class="type-row">
+              <span class="type-label">Заголовок H2 · 800</span>
+              <p class="type-sample type-h2">
+                Премиальные объекты в лучших локациях
+              </p>
+            </div>
+            <div class="type-row">
+              <span class="type-label">Заголовок H3 · 700</span>
+              <p class="type-sample type-h3">Погружаемся в задачу</p>
+            </div>
+            <div class="type-row">
+              <span class="type-label">Текст · 500</span>
+              <p class="type-sample type-body">
+                Подберем идеальный объект, обеспечим безопасную сделку и полное
+                сопровождение.
+              </p>
+            </div>
+            <div class="type-row">
+              <span class="type-label">Подпись · 700</span>
+              <p class="type-sample type-subtitle">лучшие объекты</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- COLORS -->
+      <section class="section container reveal" id="colors">
+        <span class="subtitle">03 — цвета</span>
+        <h2>Спокойная палитра с одним акцентом</h2>
+        <p class="section-lead">
+          Основа — чёрный, белый и холодный серый. Тёплый акцент используется
+          понемногу: иконки, наведение, детали.
+        </p>
+
+        <div class="palette">
+          <div class="swatch">
+            <span class="swatch-color" style="background: #0e0e10"></span>
+            <strong>#0e0e10</strong>
+            <small>Основной текст и кнопки</small>
+          </div>
+          <div class="swatch">
+            <span
+              class="swatch-color"
+              style="background: #ffffff; border: 1px solid #e5e5ea"
+            ></span>
+            <strong>#ffffff</strong>
+            <small>Фон</small>
+          </div>
+          <div class="swatch">
+            <span class="swatch-color" style="background: #f4f4f6"></span>
+            <strong>#f4f4f6</strong>
+            <small>Карточки и секции</small>
+          </div>
+          <div class="swatch">
+            <span class="swatch-color" style="background: #6c6c72"></span>
+            <strong>#6c6c72</strong>
+            <small>Второстепенный текст</small>
+          </div>
+          <div class="swatch">
+            <span class="swatch-color" style="background: #424246"></span>
+            <strong>#424246</strong>
+            <small>Навигация</small>
+          </div>
+          <div class="swatch">
+            <span class="swatch-color" style="background: #8c6d46"></span>
+            <strong>#8c6d46</strong>
+            <small>Тёплый акцент</small>
+          </div>
+        </div>
+      </section>
+
+      <!-- LAYOUT -->
+      <section class="section bg-light reveal" id="layout">
+        <div class="container">
+          <span class="subtitle">04 — сетка</span>
+          <h2>Контейнер и отступы</h2>
+          <div class="grid-cards">
+            <article class="info-card">
+              <h3>Контейнер</h3>
+              <p>
+                Ширина до 1368px, боковые отступы 72px. На планшете и телефоне
+                они меньше.
+              </p>
+            </article>
+            <article class="info-card">
+              <h3>Ритм секций</h3>
+              <p>Между секциями большой воздух — от 64 до 112px.</p>
+            </article>
+            <article class="info-card">
+              <h3>Сетка объектов</h3>
+              <p>3 колонки на компьютере, 1 колонка на телефоне.</p>
+            </article>
+            <article class="info-card">
+              <h3>Процесс</h3>
+              <p>4 колонки с линией между шагами, на телефоне — 1 колонка.</p>
+            </article>
+            <article class="info-card">
+              <h3>Первый экран</h3>
+              <p>
+                2 колонки: текст слева, фото справа. На телефоне фото сверху.
+              </p>
+            </article>
+            <article class="info-card">
+              <h3>Скругления</h3>
+              <p>Карточки 22px, фото 24px, кнопки — полностью круглые.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- COMPONENTS -->
+      <section class="section container reveal" id="components">
+        <span class="subtitle">05 — элементы</span>
+        <h2>Основные элементы сайта</h2>
+
+        <div class="components">
+          <article class="component-card">
+            <h3>Кнопка</h3>
+            <p>
+              Круглая, чёрная. При наведении появляется тёплый отблеск, стрелка
+              чуть сдвигается вправо.
+            </p>
+            <button type="button" class="btn">
+              <span>Найти недвижимость</span>
+              <i class="bi bi-arrow-right-short"></i>
+            </button>
+          </article>
+
+          <article class="component-card">
+            <h3>Карточка объекта</h3>
+            <p>
+              Светлый фон, метка класса, цена и круглая стрелка. При наведении
+              карточка приподнимается, фото приближается.
+            </p>
+            <div class="mini-card">
+              <div class="mini-card-img">
+                <img
+                  src="../../img/minimalism/cardBusiness.png"
+                  alt="Пример карточки"
+                />
+                <span class="card-tag">Бизнес-класс</span>
+              </div>
+              <div class="mini-card-info">
+                <div>
+                  <h4>ЖК «Северный Парк»</h4>
+                  <span class="price">от 12,8 млн ₽ за 45 м²</span>
+                </div>
+                <span class="btn-arrow"
+                  ><i class="bi bi-arrow-right-short"></i
+                ></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="component-card">
+            <h3>Шаг процесса</h3>
+            <p>
+              Номер в круге и короткий текст. При наведении круг становится
+              акцентным.
+            </p>
+            <div class="mini-step">
+              <span class="step-num">1</span>
+              <h3>Погружаемся<br />в задачу</h3>
+              <p>Изучаем ваши цели и потребности</p>
+            </div>
+          </article>
+
+          <article class="component-card">
+            <h3>Окно заявки</h3>
+            <p>
+              Затемнение фона, плавное появление, простая форма и экран
+              «спасибо».
+            </p>
+            <div class="mini-modal">
+              <span class="modal-subtitle">консультация</span>
+              <strong>Подберем объект под ваш запрос</strong>
+              <div class="mini-field">Имя</div>
+              <div class="mini-field">Телефон</div>
+              <span class="mini-modal-btn">Отправить заявку</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- MOTION -->
+      <section class="section bg-light reveal" id="motion">
+        <div class="container">
+          <span class="subtitle">06 — анимации</span>
+          <h2>Плавно, но без лишнего</h2>
+          <div class="motion-grid">
+            <div class="motion-item">
+              <i class="bi bi-eye"></i>
+              <h3>Появление при скролле</h3>
+              <p>Блоки мягко всплывают, когда попадают в экран.</p>
+            </div>
+            <div class="motion-item">
+              <i class="bi bi-cursor"></i>
+              <h3>Реакция на наведение</h3>
+              <p>Карточки приподнимаются, фото приближаются, стрелки едут.</p>
+            </div>
+            <div class="motion-item">
+              <i class="bi bi-wind"></i>
+              <h3>Мягкое торможение</h3>
+              <p>Движение быстрое в начале и мягкое в конце.</p>
+            </div>
+            <div class="motion-item">
+              <i class="bi bi-universal-access"></i>
+              <h3>Без анимаций по запросу</h3>
+              <p>
+                Если в системе отключены анимации — сайт просто показывает всё
+                сразу.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- RESPONSIVE -->
+      <section class="section container reveal" id="responsive">
+        <span class="subtitle">07 — адаптив</span>
+        <h2>Как меняется на разных экранах</h2>
+        <div class="breakpoints">
+          <div class="bp">
+            <strong>Планшет</strong>
+            <span>Меньше отступы, шрифт чуть меньше, сетка в 2 колонки.</span>
+          </div>
+          <div class="bp">
+            <strong>Телефон</strong>
+            <span
+              >Меню в кнопке, первый экран в одну колонку, карточки в 1
+              колонку.</span
+            >
+          </div>
+          <div class="bp">
+            <strong>Маленький телефон</strong>
+            <span
+              >Узкие отступы, компактные кнопки, процесс в одну колонку.</span
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <section class="cta reveal">
+        <div class="cta-content">
+          <h2>Готовы посмотреть<br />проект вживую?</h2>
+          <p>Откройте основную работу или вернитесь в портфолио.</p>
+          <div class="cta-actions">
+            <a class="btn" href="../minimalism.html">
+              <span>Открыть Monolith Estate</span>
+              <i class="bi bi-arrow-right-short"></i>
+            </a>
+            <a class="btn btn-ghost" href="../main.html">
+              <span>В портфолио</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a
+        class="logo"
+        href="../main.html"
+        aria-label="Monolith Estate — в портфолио"
+      >
+        <img src="../../img/minimalism/logo.svg" alt="" class="logo-icon" />
+        <span class="logo-text">monolith<br />estate</span>
+      </a>
+      <nav class="footer-nav" aria-label="Навигация в подвале">
+        <a href="#concept">Идея</a>
+        <a href="#typography">Шрифт</a>
+        <a href="#colors">Цвета</a>
+        <a href="#layout">Сетка</a>
+        <a href="../minimalism.html">Смотреть работу</a>
+        <a href="../main.html">В портфолио</a>
+      </nav>
+      <div class="socials">
+        <a href="#"
+          ><img src="../../img/minimalism/telegram.svg" alt="Telegram"
+        /></a>
+        <a href="#"><img src="../../img/minimalism/vk.svg" alt="VK" /></a>
+        <a href="#"
+          ><img src="../../img/minimalism/youtube.svg" alt="YouTube"
+        /></a>
+      </div>
+    </footer>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const menu = document.querySelector(".mobile-menu");
+        if (menu) {
+          document.addEventListener("click", function (event) {
+            if (menu.hasAttribute("open") && !menu.contains(event.target)) {
+              menu.removeAttribute("open");
+            }
+          });
+        }
+
+        const reveals = document.querySelectorAll(".reveal");
+        if ("IntersectionObserver" in window && reveals.length) {
+          const observer = new IntersectionObserver(
+            (entries) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add("is-visible");
+                  observer.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.1, rootMargin: "0px 0px -40px 0px" },
+          );
+          reveals.forEach((el) => observer.observe(el));
+        } else {
+          reveals.forEach((el) => el.classList.add("is-visible"));
+        }
+      });
+    </script>
+  </body>
+</html>

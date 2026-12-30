@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="format-detection" content="telephone=no" />
     <link rel="shortcut icon" href="../img/favicon.png" type="image/x-icon" />
     <link
       rel="stylesheet"
@@ -18,30 +19,40 @@
     <title>DRUM RIOT</title>
   </head>
   <body>
+    <div class="scroll-progress" aria-hidden="true"></div>
+
     <div class="hero-section">
       <header class="header container">
         <div class="header-inner">
-          <div class="logo">DRUM RIOT.</div>
+          <a href="#" class="logo" aria-label="DRUM RIOT — наверх"
+            >DRUM RIOT.</a
+          >
 
-          <nav class="nav">
+          <nav class="nav" aria-label="Основная навигация">
             <a href="#about">О школе</a>
             <a href="#directions">Обучение</a>
             <a href="#reviews">Отзывы</a>
+            <a href="#faq">FAQ</a>
           </nav>
         </div>
 
-        <a href="main.html" class="btn btn-white">
-          В портфолио <i class="bi bi-arrow-up-right"></i>
-        </a>
+        <div class="header-actions">
+          <a href="presentation/brutalism.html" class="btn btn-white">
+            Презентация
+          </a>
+          <a href="main.html" class="btn btn-white"> В портфолио </a>
+        </div>
 
         <details class="mobile-menu">
           <summary aria-label="Открыть меню">
             <span></span><span></span><span></span>
           </summary>
-          <nav>
+          <nav aria-label="Мобильная навигация">
             <a href="#about">О школе</a>
             <a href="#directions">Обучение</a>
             <a href="#reviews">Отзывы</a>
+            <a href="#faq">FAQ</a>
+            <a href="presentation/brutalism.html">Презентация</a>
             <a href="main.html">В портфолио</a>
           </nav>
         </details>
@@ -63,7 +74,7 @@
 
             <a href="#about" class="arrow-down">
               Узнать больше
-              <i class="bi bi-arrow-down"></i>
+              <i class="bi bi-arrow-down" aria-hidden="true"></i>
             </a>
           </div>
         </div>
@@ -73,29 +84,33 @@
         </div>
       </section>
     </div>
-    <section class="features">
-      <div class="container features-grid">
+
+    <section class="features" aria-label="Преимущества">
+      <div class="features-grid container">
         <div class="feature-item">
           <img
             src="../img/brutalism/lightning.svg"
-            alt="Молния"
+            alt=""
             class="feature-icon"
+            aria-hidden="true"
           />
           <div><strong>С нуля</strong><br />и без скуки</div>
         </div>
         <div class="feature-item">
           <img
             src="../img/brutalism/drum.svg"
-            alt="Барабан"
+            alt=""
             class="feature-icon"
+            aria-hidden="true"
           />
           <div><strong>Любая</strong><br />музыка</div>
         </div>
         <div class="feature-item">
           <img
             src="../img/brutalism/star.svg"
-            alt="Звезда"
+            alt=""
             class="feature-icon"
+            aria-hidden="true"
           />
           <div><strong>Индивидуальный</strong><br />подход</div>
         </div>
@@ -111,6 +126,7 @@
           class="about-img"
         />
       </div>
+
       <div class="about-content">
         <span class="badge">О школе</span>
         <h2>МЕНЬШЕ ТЕОРИИ.<br />БОЛЬШЕ ЗВУКА.</h2>
@@ -121,7 +137,12 @@
           Мы создали школу для тех, кто давно хотел сесть за барабанную
           установку, но все откладывал на потом.
         </p>
+        <a href="#form" class="link-arrow about-link">
+          Записаться на пробный
+          <i class="bi bi-arrow-right" aria-hidden="true"></i>
+        </a>
       </div>
+
       <div class="about-stats">
         <div class="stat-item">
           <span class="stat-number">500+</span>
@@ -144,35 +165,38 @@
           <span class="badge">Направления</span>
           <h2>ВЫБЕРИ СВОЙ УДАР.</h2>
         </div>
+
         <div class="card card-white">
           <h3>НОВИЧОК</h3>
           <p>Обучение с нуля. Базовые ритмы, координация.</p>
-          <a href="#" class="card-footer">
+          <a href="#form" class="card-footer">
             от 3500 ₽ / урок
-            <i class="bi bi-arrow-right"></i>
+            <i class="bi bi-arrow-right" aria-hidden="true"></i>
           </a>
         </div>
+
         <div class="card card-pink">
           <h3>РОК-ЗВЕЗДА</h3>
           <p>Для тех, кто уже играет. Скорость и техника.</p>
-          <a href="#" class="card-footer">
+          <a href="#form" class="card-footer">
             от 4000 ₽ / урок
-            <i class="bi bi-arrow-right"></i>
+            <i class="bi bi-arrow-right" aria-hidden="true"></i>
           </a>
         </div>
+
         <div class="card card-yellow">
           <h3>ПРОФИ</h3>
           <p>Продвинутая техника, импровизация.</p>
-          <a href="#" class="card-footer">
+          <a href="#form" class="card-footer">
             от 4500 ₽ / урок
-            <i class="bi bi-arrow-right"></i>
+            <i class="bi bi-arrow-right" aria-hidden="true"></i>
           </a>
         </div>
       </div>
     </section>
 
     <section id="form" class="cta-section">
-      <div class="container cta-container">
+      <div class="cta-container container">
         <div class="cta-content">
           <span class="badge">Первый шаг</span>
           <h2>ХВАТИТ<br />ОТКЛАДЫВАТЬ</h2>
@@ -181,19 +205,25 @@
             с инструментом и понять, насколько это твое.
           </p>
         </div>
+
         <div class="form-wrapper">
           <h3>НАЧНИ ИГРАТЬ!</h3>
-          <form action="#">
-            <input type="text" placeholder="Твое имя" required />
-            <input type="email" placeholder="Телефон или email" required />
-            <select>
+          <form action="#" class="lead-form">
+            <input type="text" name="name" placeholder="Твое имя" required />
+            <input
+              type="text"
+              name="contact"
+              placeholder="Телефон или email"
+              required
+            />
+            <select name="level">
               <option value="" disabled selected>Твой уровень</option>
               <option value="novice">Новичок</option>
               <option value="rockstar">Рок-звезда</option>
               <option value="pro">Профи</option>
             </select>
             <button type="submit" class="btn btn-yellow">
-              Записаться <i class="bi bi-arrow-up-right"></i>
+              Записаться <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
             </button>
             <p class="form-disclaimer">
               *Нажимая на кнопку, вы соглашаетесь<br />на обработку персональных
@@ -209,15 +239,17 @@
         <span class="badge">Отзывы</span>
         <div class="reviews-grid">
           <h2>ОНИ УЖЕ<br />В ИГРЕ.</h2>
+
           <div class="review-card">
-            <span class="icon">‘‘</span>
+            <span class="icon" aria-hidden="true">‘‘</span>
             <p>
               "Пришел вообще без опыта. Через месяц уже играл любимые песни."
             </p>
             <strong>Максим, 27 лет</strong>
           </div>
+
           <div class="review-card">
-            <span class="icon">‘‘</span>
+            <span class="icon" aria-hidden="true">‘‘</span>
             <p>
               "Всегда мечтала играть в группе. Здесь очень комфортная
               атмосфера!"
@@ -226,44 +258,259 @@
           </div>
         </div>
       </div>
-      <div class="faq">
+
+      <div id="faq" class="faq">
         <span class="badge">FAQ</span>
         <h2>ЕСТЬ<br />ВОПРОСЫ?</h2>
-        <a href="#" class="faq-text link-arrow"
-          >перейти к FAQ <i class="bi bi-arrow-right"></i
-        ></a>
-        <img src="../img/brutalism/light.png" alt="Молния" class="faq-deco" />
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>
+              Нужен ли свой инструмент?
+              <i class="bi bi-plus-lg" aria-hidden="true"></i>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Нет. На пробном уроке и на занятиях мы предоставляем установку и
+                палочки. Свой инструмент понадобится только если захотите
+                заниматься дома.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              Сколько длится урок?
+              <i class="bi bi-plus-lg" aria-hidden="true"></i>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Стандартный урок — 60 минут. Для новичков можно начать с 45
+                минут, чтобы не перегружать руки и внимание.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              Можно ли заниматься без слуха?
+              <i class="bi bi-plus-lg" aria-hidden="true"></i>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Да. Ритм — это навык, который тренируется. Мы начинаем с простых
+                схем и постепенно добавляем координацию и динамику.
+              </p>
+            </div>
+          </details>
+        </div>
       </div>
     </section>
 
     <footer class="footer">
-      <div class="container footer-grid">
+      <div class="footer-grid container">
         <div class="footer-logo">
           DRUM<br />RIOT.
           <p>Играй громко.<br />Живи еще громче</p>
         </div>
+
         <div class="footer-contacts">
-          <a href="#">Связаться<i class="bi bi-arrow-up-right"></i></a>
-          <a href="main.html">Потрфолио <i class="bi bi-arrow-up-right"></i></a>
+          <a href="presentation/brutalism.html">
+            Презентация <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+          </a>
+          <a href="main.html">
+            Портфолио <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+          </a>
         </div>
       </div>
+
       <img
         src="../img/brutalism/lighthing.png"
-        alt="Декор"
+        alt=""
         class="footer-deco"
+        aria-hidden="true"
       />
     </footer>
+
+    <div class="modal" id="lead-modal" aria-hidden="true">
+      <div class="modal-overlay" data-close-modal></div>
+      <div
+        class="modal-dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modal-title"
+      >
+        <button
+          class="modal-close"
+          type="button"
+          aria-label="Закрыть"
+          data-close-modal
+        >
+          <i class="bi bi-x-lg" aria-hidden="true"></i>
+        </button>
+        <span class="badge">Первый шаг</span>
+        <h3 id="modal-title">ЗАПИСАТЬСЯ<br />НА УРОК</h3>
+        <form action="#" class="lead-form">
+          <input type="text" name="name" placeholder="Твое имя" required />
+          <input
+            type="text"
+            name="contact"
+            placeholder="Телефон или email"
+            required
+          />
+          <select name="level">
+            <option value="" disabled selected>Твой уровень</option>
+            <option value="novice">Новичок</option>
+            <option value="rockstar">Рок-звезда</option>
+            <option value="pro">Профи</option>
+          </select>
+          <button type="submit" class="btn btn-yellow">
+            Отправить <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+          </button>
+          <p class="form-disclaimer">
+            *Нажимая на кнопку, вы соглашаетесь<br />на обработку персональных
+            данных.
+          </p>
+        </form>
+      </div>
+    </div>
+
     <script>
       document.addEventListener("DOMContentLoaded", function () {
         const menu = document.querySelector(".mobile-menu");
-
         if (menu) {
           document.addEventListener("click", function (event) {
             if (menu.hasAttribute("open") && !menu.contains(event.target)) {
               menu.removeAttribute("open");
             }
           });
+          menu.querySelectorAll("nav a").forEach(function (link) {
+            link.addEventListener("click", function () {
+              menu.removeAttribute("open");
+            });
+          });
         }
+
+        const progress = document.querySelector(".scroll-progress");
+        if (progress) {
+          let raf = null;
+          function updateProgress() {
+            const top =
+              window.pageYOffset || document.documentElement.scrollTop;
+            const height =
+              document.documentElement.scrollHeight -
+              document.documentElement.clientHeight;
+            const value = height > 0 ? top / height : 0;
+            progress.style.transform = "scaleX(" + value + ")";
+            raf = null;
+          }
+          window.addEventListener(
+            "scroll",
+            function () {
+              if (!raf) raf = requestAnimationFrame(updateProgress);
+            },
+            { passive: true },
+          );
+          updateProgress();
+        }
+
+        const revealEls = document.querySelectorAll(
+          ".hero-content, .hero-image, .feature-item, .about-image-wrapper, .about-content, .about-stats, .directions-title, .card, .cta-content, .form-wrapper, .reviews, .faq, .footer-grid",
+        );
+        if ("IntersectionObserver" in window) {
+          revealEls.forEach(function (el) {
+            el.classList.add("reveal");
+          });
+          const observer = new IntersectionObserver(
+            function (entries) {
+              entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add("is-visible");
+                  observer.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.12, rootMargin: "0px 0px -40px 0px" },
+          );
+          revealEls.forEach(function (el) {
+            observer.observe(el);
+          });
+        } else {
+          revealEls.forEach(function (el) {
+            el.classList.add("is-visible");
+          });
+        }
+
+        const reduceMotion = window.matchMedia(
+          "(prefers-reduced-motion: reduce)",
+        ).matches;
+        if (!reduceMotion) {
+          document.querySelectorAll('a[href^="#"]').forEach(function (link) {
+            link.addEventListener("click", function (e) {
+              const id = link.getAttribute("href");
+              if (!id || id === "#") return;
+              const target = document.querySelector(id);
+              if (!target) return;
+              e.preventDefault();
+              target.scrollIntoView({ behavior: "smooth", block: "start" });
+            });
+          });
+        }
+
+        const modal = document.getElementById("lead-modal");
+        const openers = document.querySelectorAll("[data-open-modal]");
+        const closers = document.querySelectorAll("[data-close-modal]");
+
+        function openModal() {
+          if (!modal) return;
+          modal.classList.add("is-open");
+          modal.setAttribute("aria-hidden", "false");
+          document.body.classList.add("modal-open");
+          const firstInput = modal.querySelector("input");
+          if (firstInput) firstInput.focus();
+        }
+        function closeModal() {
+          if (!modal) return;
+          modal.classList.remove("is-open");
+          modal.setAttribute("aria-hidden", "true");
+          document.body.classList.remove("modal-open");
+        }
+
+        openers.forEach(function (btn) {
+          btn.addEventListener("click", function (e) {
+            e.preventDefault();
+            openModal();
+          });
+        });
+        closers.forEach(function (btn) {
+          btn.addEventListener("click", closeModal);
+        });
+        document.addEventListener("keydown", function (e) {
+          if (
+            e.key === "Escape" &&
+            modal &&
+            modal.classList.contains("is-open")
+          ) {
+            closeModal();
+          }
+        });
+
+        document.querySelectorAll(".lead-form").forEach(function (form) {
+          form.addEventListener("submit", function (e) {
+            e.preventDefault();
+            const btn = form.querySelector('button[type="submit"]');
+            if (!btn) return;
+            const original = btn.innerHTML;
+            btn.disabled = true;
+            btn.innerHTML = "Отправлено ✓";
+            setTimeout(function () {
+              btn.disabled = false;
+              btn.innerHTML = original;
+              form.reset();
+              if (modal && modal.classList.contains("is-open")) closeModal();
+            }, 1400);
+          });
+        });
       });
     </script>
   </body>

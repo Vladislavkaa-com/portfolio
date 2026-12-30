@@ -17,8 +17,10 @@
         <div class="grid grid-top">
           <!-- Контакты -->
           <div class="card card-top">
-            <div class="card-title">Контакты</div>
-            <a href="#" class="card-btn" id="openContacts"
+            <a href="#" class="card-link" id="openContacts">
+              <div class="card-title">Контакты</div>
+            </a>
+            <a href="#" class="card-btn" id="openContactsBtn"
               ><i class="bi bi-arrow-right"></i
             ></a>
           </div>
@@ -48,7 +50,7 @@
 
         <div class="grid grid-bottom">
           <div class="card">
-            <a href="swiss.html" class="card-link">
+            <a href="presentation/swiss.html" class="card-link">
               <div class="card-title">AERIS</div>
               <div class="card-subtitle">Swiss Editorial</div>
               <div class="card-desc">
@@ -57,13 +59,13 @@
                 спокойная палитра и фактуры стекла и камня добавляют глубину.
               </div>
             </a>
-            <a href="swiss.html" class="card-btn"
+            <a href="presentation/swiss.html" class="card-btn"
               ><i class="bi bi-arrow-right"></i
             ></a>
           </div>
 
           <div class="card">
-            <a href="brutalism.html" class="card-link">
+            <a href="presentation/brutalism.html" class="card-link">
               <div class="card-title">DRUM RIOT</div>
               <div class="card-subtitle">Neo Brutalism</div>
               <div class="card-desc">
@@ -73,13 +75,13 @@
                 жёлтые акценты и ч/б фото рук с палочками усиливают энергию.
               </div>
             </a>
-            <a href="brutalism.html" class="card-btn"
+            <a href="presentation/brutalism.html" class="card-btn"
               ><i class="bi bi-arrow-right"></i
             ></a>
           </div>
 
           <div class="card">
-            <a href="minimalism.html" class="card-link">
+            <a href="presentation/minimalism.html" class="card-link">
               <div class="card-title">MONOLITH ESTATE</div>
               <div class="card-subtitle">Conversion Minimalism</div>
               <div class="card-desc">
@@ -155,7 +157,16 @@
       >
         <div class="form-group">
           <label for="name">Ваше имя</label>
-          <input type="text" id="name" name="name" required placeholder="Имя" />
+          <input
+            type="text"
+            id="name"
+            name="name"
+            required
+            minlength="2"
+            maxlength="60"
+            autocomplete="name"
+            placeholder="Имя"
+          />
         </div>
 
         <div class="form-group">
@@ -165,6 +176,8 @@
             id="email"
             name="email"
             required
+            maxlength="120"
+            autocomplete="email"
             placeholder="example@mail.com"
           />
         </div>
@@ -176,6 +189,8 @@
             name="message"
             rows="4"
             required
+            minlength="10"
+            maxlength="2000"
             placeholder="Описание ТЗ"
           ></textarea>
         </div>

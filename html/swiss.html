@@ -15,51 +15,78 @@
       href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
     />
     <link rel="stylesheet" href="../css/swiss.css" />
-    <title>AERIS</title>
+    <title>AERIS — Лёгкость, которую видно</title>
+    <meta
+      name="description"
+      content="AERIS — концептуальный парфюмерный бренд. Туалетная вода 30 мл. Тяжёлое — парит, лёгкое — остаётся."
+    />
   </head>
   <body>
     <section class="hero">
       <img
         src="../img/swiss/contentOne.png"
-        alt="Композиция AERIS"
+        alt="Композиция AERIS: флакон, камень и кристалл"
         class="hero-bg-image"
       />
       <header class="header">
-        <div class="logo">AERIS</div>
-        <nav class="nav">
-          <a href="#">О бренде</a>
-          <a href="#">Коллекция</a>
-          <a href="#">Контакты</a>
+        <a href="swiss.html" class="logo">AERIS</a>
+        <nav class="nav" aria-label="Основная навигация">
+          <a href="#about">О бренде</a>
+          <a href="#collection">Коллекция</a>
+          <a href="#contacts">Контакты</a>
         </nav>
-        <div class="cart">
-          <a href="main.html">В портфолио</a>
+        <div class="header-actions">
+          <button
+            type="button"
+            class="header-cart"
+            id="openCartBtn"
+            aria-label="Корзина"
+          >
+            <span class="cart-label">Корзина</span>
+            <span class="cart-count" id="cartCount" hidden>0</span>
+          </button>
+          <a href="main.html" class="header-portfolio">Портфолио</a>
+          <a href="presentation/swiss.html" class="header-portfolio"
+            >Презентация</a
+          >
         </div>
         <details class="mobile-menu">
           <summary aria-label="Открыть меню">
             <span></span><span></span><span></span>
           </summary>
-          <nav>
-            <a href="#">О бренде</a>
-            <a href="#">Коллекция</a>
-            <a href="#">Контакты</a>
-            <a href="main.html">В портфолио</a>
+          <nav aria-label="Мобильная навигация">
+            <a href="#about">О бренде</a>
+            <a href="#collection">Коллекция</a>
+            <a href="#contacts">Контакты</a>
+            <button
+              type="button"
+              class="mobile-cart-link"
+              id="openCartBtnMobile"
+            >
+              Корзина
+            </button>
+            <a href="main.html">Портфолио</a>
+            <a href="presentation/swiss.html">Презентация</a>
           </nav>
         </details>
       </header>
+
       <div class="hero-content">
         <h1>Тяжёлое —<br />парит.<br />Лёгкое —<br />остаётся.</h1>
         <p class="subtitle">ТУАЛЕТНАЯ ВОДА · 30 МЛ · ЧИСТЫЙ ВОЗДУХ</p>
         <a href="#collection" class="btn-primary"
-          >Почувствовать невесомость <span class="bi bi-arrow-right"></span
+          >Почувствовать невесомость
+          <span class="bi bi-arrow-right" aria-hidden="true"></span
         ></a>
       </div>
     </section>
 
-    <section class="about">
+    <section class="about reveal" id="about">
       <div class="about-image left">
         <img
           src="../img/swiss/ContentTwoLeft stone.png"
           alt="Камень крупным планом"
+          loading="lazy"
         />
       </div>
       <div class="about-text">
@@ -73,23 +100,25 @@
         <img
           src="../img/swiss/ContentTwoLeft glass.png"
           alt="Кристалл в свете"
+          loading="lazy"
         />
       </div>
     </section>
 
-    <section class="collection" id="collection">
+    <section class="collection reveal" id="collection">
       <h2>Три состояния невесомости.</h2>
       <div class="cards-container">
-        <div class="card">
+        <article class="card" data-product="par">
           <div class="card-img-wrapper">
             <div class="card-overlay-label">
-              <span>01</span>
-              <span style="color: #756b62">ПАР</span>
+              <span class="card-number">01</span>
+              <span class="card-overlay-name">ПАР</span>
             </div>
             <img
               src="../img/swiss/all par.png"
               alt="Аромат ПАР"
               class="card-image"
+              loading="lazy"
             />
           </div>
           <div class="card-info">
@@ -97,22 +126,24 @@
               <p class="card-desc">Древесный,<br />обволакивающий</p>
               <span class="price">7 900 ₽</span>
             </div>
-            <a href="#" class="card-btn"
-              >Выбрать аромат <span class="bi bi-arrow-right"> </span
-            ></a>
+            <button type="button" class="card-btn" data-open-product="par">
+              Выбрать аромат
+              <span class="bi bi-arrow-right" aria-hidden="true"></span>
+            </button>
           </div>
-        </div>
+        </article>
 
-        <div class="card">
+        <article class="card" data-product="veter">
           <div class="card-img-wrapper">
             <div class="card-overlay-label">
-              <span>02</span>
-              <span style="color: #756b62">ВЕТЕР</span>
+              <span class="card-number">02</span>
+              <span class="card-overlay-name">ВЕТЕР</span>
             </div>
             <img
               src="../img/swiss/all veter.png"
               alt="Аромат ВЕТЕР"
               class="card-image"
+              loading="lazy"
             />
           </div>
           <div class="card-info">
@@ -120,22 +151,24 @@
               <p class="card-desc">Цветочный,<br />воздушный</p>
               <span class="price">7 900 ₽</span>
             </div>
-            <a href="#" class="card-btn"
-              >Выбрать аромат <span class="bi bi-arrow-right"></span
-            ></a>
+            <button type="button" class="card-btn" data-open-product="veter">
+              Выбрать аромат
+              <span class="bi bi-arrow-right" aria-hidden="true"></span>
+            </button>
           </div>
-        </div>
+        </article>
 
-        <div class="card">
+        <article class="card" data-product="svet">
           <div class="card-img-wrapper">
             <div class="card-overlay-label">
-              <span>03</span>
-              <span style="color: #756b62">СВЕТ</span>
+              <span class="card-number">03</span>
+              <span class="card-overlay-name">СВЕТ</span>
             </div>
             <img
               src="../img/swiss/all light.png"
               alt="Аромат СВЕТ"
               class="card-image"
+              loading="lazy"
             />
           </div>
           <div class="card-info">
@@ -143,45 +176,200 @@
               <p class="card-desc">Цитрусовый,<br />прозрачный</p>
               <span class="price">7 900 ₽</span>
             </div>
-            <a href="#" class="card-btn"
-              >Выбрать аромат <span class="bi bi-arrow-right"></span
-            ></a>
+            <button type="button" class="card-btn" data-open-product="svet">
+              Выбрать аромат
+              <span class="bi bi-arrow-right" aria-hidden="true"></span>
+            </button>
           </div>
-        </div>
+        </article>
       </div>
     </section>
 
-    <section class="banner">
+    <section class="banner reveal">
       <div class="banner-content">
         <h2>Спроектировано,<br />чтобы не чувствоваться.</h2>
         <p>Стекло. Свет. Воздух. Ноль давления.</p>
       </div>
       <div class="banner-image">
-        <img src="../img/swiss/contentTwo shelk.png" alt="Лёгкая ткань" />
+        <img
+          src="../img/swiss/contentTwo shelk.png"
+          alt="Лёгкая ткань"
+          loading="lazy"
+        />
       </div>
     </section>
 
-    <footer class="footer">
-      <div class="footer-left">
+    <footer class="footer" id="contacts">
+      <div class="footer-brand">
         <div class="logo">AERIS</div>
-        <p>Легкость,<br />которую видно.</p>
       </div>
-      <div class="footer-links">
-        <a href="#">Контакты</a>
-        <a href="main.html">В портфолио</a>
+
+      <div class="footer-center">
+        <a href="main.html" class="footer-portfolio">Портфолио</a>
+        <a href="presentation/swiss.html" class="footer-portfolio"
+          >Презентация</a
+        >
       </div>
-      <div class="footer-social">
-        <a href="#" aria-label="Telegram"
-          ><img src="../img/swiss/telegram.svg" alt="Telegram"
-        /></a>
-        <a href="#" aria-label="VK"
-          ><img src="../img/swiss/vk.svg" alt="VK"
-        /></a>
-        <a href="#" aria-label="Instagram"
-          ><img src="../img/swiss/instagram.svg" alt="Instagram"
-        /></a>
+
+      <div class="footer-social" aria-label="Социальные сети (заглушки)">
+        <span class="footer-social-item" role="img" aria-label="Telegram">
+          <svg
+            viewBox="0 0 24 24"
+            width="18"
+            height="18"
+            fill="currentColor"
+            aria-hidden="true"
+          >
+            <path
+              d="M21.9 4.1 18.7 19.2c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.1 12.9 1.1 11.3c-1.1-.3-1.1-1.1.2-1.6L20.5 2.4c.9-.3 1.7.2 1.4 1.7z"
+            />
+          </svg>
+        </span>
+        <span class="footer-social-item" role="img" aria-label="VK">
+          <svg
+            viewBox="0 0 24 24"
+            width="18"
+            height="18"
+            fill="currentColor"
+            aria-hidden="true"
+          >
+            <path
+              d="M13.2 18.1c-5.4 0-8.5-3.7-8.6-9.8h2.7c.1 4.5 2.1 6.4 3.7 6.8V8.3h2.6v3.9c1.5-.2 3.1-1.9 3.6-3.9h2.6c-.4 2.4-2.1 4.1-3.3 4.8 1.2.6 3.1 2.1 3.8 5h-2.8c-.6-1.8-2-3.2-3.9-3.4v3.4h-.4z"
+            />
+          </svg>
+        </span>
+        <span class="footer-social-item" role="img" aria-label="Instagram">
+          <svg
+            viewBox="0 0 24 24"
+            width="18"
+            height="18"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            aria-hidden="true"
+          >
+            <rect x="3" y="3" width="18" height="18" rx="5" />
+            <circle cx="12" cy="12" r="4" />
+            <circle
+              cx="17.2"
+              cy="6.8"
+              r="1"
+              fill="currentColor"
+              stroke="none"
+            />
+          </svg>
+        </span>
       </div>
     </footer>
+
+    <dialog
+      class="modal product-modal"
+      id="productModal"
+      aria-labelledby="productModalTitle"
+    >
+      <button
+        type="button"
+        class="modal-close"
+        data-close-modal
+        aria-label="Закрыть"
+      >
+        <span class="bi bi-x-lg" aria-hidden="true"></span>
+      </button>
+      <div class="product-modal-grid">
+        <div class="product-modal-image">
+          <img id="productModalImg" src="" alt="" />
+        </div>
+        <div class="product-modal-info">
+          <p class="small-title" id="productModalCode">01 · ПАР</p>
+          <h2 id="productModalTitle">ПАР</h2>
+          <p class="product-modal-desc" id="productModalDesc"></p>
+          <p class="product-modal-notes" id="productModalNotes"></p>
+          <div class="product-modal-price" id="productModalPrice">7 900 ₽</div>
+          <div class="product-modal-actions">
+            <div class="qty-control" aria-label="Количество">
+              <button
+                type="button"
+                class="qty-btn"
+                data-qty="-1"
+                aria-label="Уменьшить"
+              >
+                −
+              </button>
+              <span class="qty-value" id="productModalQty">1</span>
+              <button
+                type="button"
+                class="qty-btn"
+                data-qty="1"
+                aria-label="Увеличить"
+              >
+                +
+              </button>
+            </div>
+            <button
+              type="button"
+              class="btn-primary btn-add-to-cart"
+              id="addToCartBtn"
+            >
+              Добавить в корзину
+              <span class="bi bi-bag-plus" aria-hidden="true"></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <dialog
+      class="modal cart-modal"
+      id="cartModal"
+      aria-labelledby="cartModalTitle"
+    >
+      <button
+        type="button"
+        class="modal-close"
+        data-close-modal
+        aria-label="Закрыть"
+      >
+        <span class="bi bi-x-lg" aria-hidden="true"></span>
+      </button>
+
+      <div id="cartView">
+        <div class="cart-modal-header">
+          <p class="small-title">ВАШ ЗАКАЗ</p>
+          <h2 id="cartModalTitle">Корзина</h2>
+        </div>
+        <div class="cart-modal-body" id="cartItems"></div>
+        <div class="cart-modal-footer" id="cartFooter" hidden>
+          <div class="cart-total">
+            <span>Итого</span>
+            <strong id="cartTotal">0 ₽</strong>
+          </div>
+          <button
+            type="button"
+            class="btn-primary btn-checkout"
+            id="checkoutBtn"
+          >
+            Оформить заказ
+            <span class="bi bi-arrow-right" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+
+      <div id="orderSuccess" class="order-success" hidden>
+        <div class="order-success-icon" aria-hidden="true">
+          <span class="bi bi-check2"></span>
+        </div>
+        <p class="small-title">ЗАКАЗ ОФОРМЛЕН</p>
+        <h2>Спасибо!</h2>
+        <p class="order-success-text">
+          Мы свяжемся с вами для подтверждения деталей заказа и доставки.
+        </p>
+        <button type="button" class="btn-primary" id="successCloseBtn">
+          Вернуться к коллекции
+          <span class="bi bi-arrow-right" aria-hidden="true"></span>
+        </button>
+      </div>
+    </dialog>
+
     <script>
       document.addEventListener("DOMContentLoaded", function () {
         const menu = document.querySelector(".mobile-menu");
@@ -193,6 +381,313 @@
             }
           });
         }
+
+        const reveals = document.querySelectorAll(".reveal");
+        if ("IntersectionObserver" in window && reveals.length) {
+          const observer = new IntersectionObserver(
+            (entries) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add("is-visible");
+                  observer.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.12, rootMargin: "0px 0px -40px 0px" },
+          );
+          reveals.forEach((el) => observer.observe(el));
+        } else {
+          reveals.forEach((el) => el.classList.add("is-visible"));
+        }
+
+        const PRODUCTS = {
+          par: {
+            code: "01 · ПАР",
+            name: "ПАР",
+            desc: "Древесный, обволакивающий аромат. Тёплые ноты сандала и кедра, мягко окутывающие и оставляющие ощущение невесомости.",
+            notes: "Сандал · Кедр · Амбра · Белый мускус",
+            price: 7900,
+            img: "../img/swiss/all par.png",
+          },
+          veter: {
+            code: "02 · ВЕТЕР",
+            name: "ВЕТЕР",
+            desc: "Цветочный, воздушный аромат. Прозрачные лепестки, лёгкий бриз и чистое звучание белых цветов.",
+            notes: "Жасмин · Пион · Бергамот · Белый чай",
+            price: 7900,
+            img: "../img/swiss/all veter.png",
+          },
+          svet: {
+            code: "03 · СВЕТ",
+            name: "СВЕТ",
+            desc: "Цитрусовый, прозрачный аромат. Вспышка солнечного света, сочная цедра и кристальная свежесть.",
+            notes: "Бергамот · Лимон · Нероли · Ветивер",
+            price: 7900,
+            img: "../img/swiss/all light.png",
+          },
+        };
+
+        let cart = [];
+        try {
+          cart = JSON.parse(localStorage.getItem("aeris_cart") || "[]");
+        } catch (e) {
+          cart = [];
+        }
+
+        const cartCountEl = document.getElementById("cartCount");
+        const cartItemsEl = document.getElementById("cartItems");
+        const cartTotalEl = document.getElementById("cartTotal");
+        const cartFooterEl = document.getElementById("cartFooter");
+        const cartViewEl = document.getElementById("cartView");
+        const orderSuccessEl = document.getElementById("orderSuccess");
+        const checkoutBtn = document.getElementById("checkoutBtn");
+
+        function saveCart() {
+          localStorage.setItem("aeris_cart", JSON.stringify(cart));
+        }
+
+        function formatPrice(value) {
+          return new Intl.NumberFormat("ru-RU").format(value) + " ₽";
+        }
+
+        function updateCartCount() {
+          const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
+          if (totalQty > 0) {
+            cartCountEl.textContent = totalQty;
+            cartCountEl.hidden = false;
+            cartCountEl.classList.remove("is-bump");
+            void cartCountEl.offsetWidth;
+            cartCountEl.classList.add("is-bump");
+          } else {
+            cartCountEl.hidden = true;
+          }
+        }
+
+        function renderCart() {
+          if (!orderSuccessEl.hidden) return;
+
+          if (!cart.length) {
+            cartItemsEl.innerHTML = `
+              <div class="cart-empty">
+                <span class="bi bi-bag" aria-hidden="true"></span>
+                <p>Корзина пока пуста.</p>
+                <p class="cart-empty-sub">Выберите аромат из коллекции, чтобы добавить его сюда.</p>
+                <button type="button" class="btn-primary cart-empty-btn" id="goToCollectionBtn">
+                  Перейти к коллекции
+                  <span class="bi bi-arrow-right" aria-hidden="true"></span>
+                </button>
+              </div>
+            `;
+            cartTotalEl.textContent = "0 ₽";
+            cartFooterEl.hidden = true;
+            checkoutBtn.disabled = true;
+            checkoutBtn.setAttribute("aria-disabled", "true");
+
+            const btn = document.getElementById("goToCollectionBtn");
+            if (btn) {
+              btn.addEventListener("click", () => {
+                cartModal.close();
+                document
+                  .getElementById("collection")
+                  ?.scrollIntoView({ behavior: "smooth" });
+              });
+            }
+            return;
+          }
+
+          cartFooterEl.hidden = false;
+          checkoutBtn.disabled = false;
+          checkoutBtn.removeAttribute("aria-disabled");
+
+          cartItemsEl.innerHTML = cart
+            .map((item) => {
+              const p = PRODUCTS[item.id];
+              if (!p) return "";
+              return `
+                <div class="cart-item" data-id="${item.id}">
+                  <img src="${p.img}" alt="${p.name}" class="cart-item-img" />
+                  <div class="cart-item-info">
+                    <span class="cart-item-code">${p.code}</span>
+                    <strong class="cart-item-name">${p.name}</strong>
+                    <span class="cart-item-price">${formatPrice(p.price)}</span>
+                  </div>
+                  <div class="cart-item-controls">
+                    <div class="qty-control qty-control-sm">
+                      <button type="button" class="qty-btn" data-cart-qty="-1" aria-label="Уменьшить">−</button>
+                      <span class="qty-value">${item.qty}</span>
+                      <button type="button" class="qty-btn" data-cart-qty="1" aria-label="Увеличить">+</button>
+                    </div>
+                    <button type="button" class="cart-remove" data-cart-remove aria-label="Удалить">
+                      <span class="bi bi-trash3" aria-hidden="true"></span>
+                    </button>
+                  </div>
+                </div>
+              `;
+            })
+            .join("");
+
+          const total = cart.reduce((sum, item) => {
+            const p = PRODUCTS[item.id];
+            return sum + (p ? p.price * item.qty : 0);
+          }, 0);
+          cartTotalEl.textContent = formatPrice(total);
+        }
+
+        function addToCart(productId, qty = 1) {
+          const existing = cart.find((i) => i.id === productId);
+          if (existing) {
+            existing.qty += qty;
+          } else {
+            cart.push({ id: productId, qty });
+          }
+          saveCart();
+          updateCartCount();
+          renderCart();
+        }
+
+        const productModal = document.getElementById("productModal");
+        const cartModal = document.getElementById("cartModal");
+        let currentProductId = null;
+        let currentQty = 1;
+
+        const modalImg = document.getElementById("productModalImg");
+        const modalCode = document.getElementById("productModalCode");
+        const modalTitle = document.getElementById("productModalTitle");
+        const modalDesc = document.getElementById("productModalDesc");
+        const modalNotes = document.getElementById("productModalNotes");
+        const modalPrice = document.getElementById("productModalPrice");
+        const modalQty = document.getElementById("productModalQty");
+
+        function openProductModal(id) {
+          const p = PRODUCTS[id];
+          if (!p) return;
+          currentProductId = id;
+          currentQty = 1;
+          modalImg.src = p.img;
+          modalImg.alt = p.name;
+          modalCode.textContent = p.code;
+          modalTitle.textContent = p.name;
+          modalDesc.textContent = p.desc;
+          modalNotes.textContent = p.notes;
+          modalPrice.textContent = formatPrice(p.price);
+          modalQty.textContent = currentQty;
+          productModal.showModal();
+        }
+
+        function openCartModal() {
+          orderSuccessEl.hidden = true;
+          cartViewEl.hidden = false;
+          renderCart();
+          cartModal.showModal();
+        }
+
+        document.querySelectorAll("[data-open-product]").forEach((btn) => {
+          btn.addEventListener("click", () =>
+            openProductModal(btn.dataset.openProduct),
+          );
+        });
+
+        document
+          .getElementById("openCartBtn")
+          .addEventListener("click", openCartModal);
+        document
+          .getElementById("openCartBtnMobile")
+          .addEventListener("click", () => {
+            if (menu) menu.removeAttribute("open");
+            openCartModal();
+          });
+
+        document.querySelectorAll("[data-close-modal]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            btn.closest("dialog").close();
+          });
+        });
+
+        [productModal, cartModal].forEach((dialog) => {
+          dialog.addEventListener("click", (event) => {
+            if (event.target === dialog) dialog.close();
+          });
+        });
+
+        document.querySelectorAll("#productModal .qty-btn").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            currentQty = Math.max(1, currentQty + Number(btn.dataset.qty));
+            modalQty.textContent = currentQty;
+          });
+        });
+
+        document
+          .getElementById("addToCartBtn")
+          .addEventListener("click", () => {
+            if (currentProductId) {
+              addToCart(currentProductId, currentQty);
+              productModal.close();
+              openCartModal();
+            }
+          });
+
+        cartItemsEl.addEventListener("click", (event) => {
+          const itemEl = event.target.closest(".cart-item");
+          if (!itemEl) return;
+          const id = itemEl.dataset.id;
+          const item = cart.find((i) => i.id === id);
+          if (!item) return;
+
+          const qtyBtn = event.target.closest("[data-cart-qty]");
+          if (qtyBtn) {
+            item.qty += Number(qtyBtn.dataset.cartQty);
+            if (item.qty <= 0) {
+              cart = cart.filter((i) => i.id !== id);
+            }
+            saveCart();
+            updateCartCount();
+            renderCart();
+            return;
+          }
+
+          if (event.target.closest("[data-cart-remove]")) {
+            cart = cart.filter((i) => i.id !== id);
+            saveCart();
+            updateCartCount();
+            renderCart();
+          }
+        });
+
+        checkoutBtn.addEventListener("click", () => {
+          if (!cart.length) {
+            cartModal.close();
+            document
+              .getElementById("collection")
+              ?.scrollIntoView({ behavior: "smooth" });
+            return;
+          }
+          cart = [];
+          saveCart();
+          updateCartCount();
+          cartViewEl.hidden = true;
+          cartFooterEl.hidden = true;
+          orderSuccessEl.hidden = false;
+        });
+
+        document
+          .getElementById("successCloseBtn")
+          .addEventListener("click", () => {
+            cartModal.close();
+            orderSuccessEl.hidden = true;
+            cartViewEl.hidden = false;
+            document
+              .getElementById("collection")
+              ?.scrollIntoView({ behavior: "smooth" });
+          });
+
+        cartModal.addEventListener("close", () => {
+          orderSuccessEl.hidden = true;
+          cartViewEl.hidden = false;
+          renderCart();
+        });
+
+        updateCartCount();
+        renderCart();
       });
     </script>
   </body>

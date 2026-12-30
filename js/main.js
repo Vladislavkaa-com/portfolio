@@ -1,6 +1,7 @@
 const contactDialog = document.getElementById("contactDialog");
 const emailDialog = document.getElementById("emailDialog");
 const openContactsBtn = document.getElementById("openContacts");
+const openContactsArrow = document.getElementById("openContactsBtn");
 const closeContactsBtn = document.getElementById("closeFormBtn");
 const openEmailBtn = document.getElementById("openEmailForm");
 const closeEmailBtn = document.getElementById("closeEmailBtn");
@@ -18,9 +19,17 @@ if (document.readyState === "loading") {
 }
 window.addEventListener("load", showPage);
 
-// Открыть первое окно (контакты)
+// Открыть первое окно (контакты) — по заголовку
 if (openContactsBtn) {
   openContactsBtn.addEventListener("click", (e) => {
+    e.preventDefault();
+    contactDialog.showModal();
+  });
+}
+
+// Открыть первое окно — по стрелке в карточке
+if (openContactsArrow) {
+  openContactsArrow.addEventListener("click", (e) => {
     e.preventDefault();
     contactDialog.showModal();
   });
@@ -95,7 +104,7 @@ document.querySelectorAll("a[href]").forEach((link) => {
   link.addEventListener("click", (e) => {
     const href = link.getAttribute("href");
     if (!href || href.startsWith("#") || href.startsWith("http")) return;
-    if (link.id === "openContacts") return;
+    if (link.id === "openContacts" || link.id === "openContactsBtn") return;
     e.preventDefault();
     document.body.classList.add("page-leaving");
     setTimeout(() => {
@@ -104,10 +113,36 @@ document.querySelectorAll("a[href]").forEach((link) => {
   });
 });
 
-// Отправка формы через Formspree
+// Отправка формы через Formspree + валидация
 if (form) {
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
+
+    // Honeypot: если скрытое поле заполнено — это бот
+    const gotcha = form.querySelector('input[name="_gotcha"]');
+    if (gotcha && gotcha.value.trim() !== "") {
+      return;
+    }
+
+    // Дополнительная проверка (страховка, если браузер пропустил)
+    const name = form.querySelector("#name").value.trim();
+    const email = form.querySelector("#email").value.trim();
+    const message = form.querySelector("#message").value.trim();
+
+    if (name.length < 2) {
+      alert("Пожалуйста, укажите имя (минимум 2 символа).");
+      return;
+    }
+
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      alert("Пожалуйста, укажите корректный email.");
+      return;
+    }
+
+    if (message.length < 10) {
+      alert("Опишите задачу подробнее (минимум 10 символов).");
+      return;
+    }
 
     const submitBtn = form.querySelector(".submit-btn");
     const originalText = submitBtn.innerHTML;

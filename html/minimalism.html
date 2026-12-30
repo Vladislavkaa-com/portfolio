@@ -29,9 +29,14 @@
         <a href="#services">Услуги</a>
         <a href="#process">Этапы сделки</a>
       </nav>
-      <a class="btn" href="main.html"
-        >В портфолио <i class="bi bi-arrow-right-short"></i
-      ></a>
+      <div class="header-actions">
+        <a class="btn btn-ghost" href="presentation/minimalism.html">
+          <span>Презентация</span>
+        </a>
+        <a class="btn" href="main.html"
+          ><span>В портфолио</span> <i class="bi bi-arrow-right-short"></i
+        ></a>
+      </div>
       <details class="mobile-menu">
         <summary aria-label="Открыть меню">
           <span></span><span></span><span></span>
@@ -39,6 +44,7 @@
         <nav>
           <a href="#catalog">Каталог</a><a href="#about">О компании</a
           ><a href="#services">Услуги</a> <a href="#process">Этапы сделки</a
+          ><a href="presentation/minimalism.html">Презентация</a
           ><a href="main.html">В портфолио</a>
         </nav>
       </details>
@@ -53,9 +59,15 @@
             Подберем идеальный объект, обеспечим<br />
             безопасную сделку и полное сопровождение
           </p>
-          <a class="btn" href="#catalog"
-            >Найти недвижимость <i class="bi bi-arrow-right-short"></i
-          ></a>
+          <button
+            type="button"
+            class="btn"
+            data-modal-open
+            aria-haspopup="dialog"
+          >
+            <span>Найти недвижимость</span>
+            <i class="bi bi-arrow-right-short"></i>
+          </button>
         </div>
         <div class="hero-image">
           <img
@@ -65,15 +77,25 @@
         </div>
       </section>
 
-      <section class="objects container" id="catalog">
+      <section class="objects container reveal" id="catalog">
         <div class="section-header">
           <div>
             <span class="subtitle">лучшие объекты</span>
             <h2>Премиальные объекты<br />в лучших локациях</h2>
           </div>
-          <a class="link-all" href="#contact"
-            >Все объекты <i class="bi bi-arrow-right-short"></i
-          ></a>
+          <button
+            type="button"
+            class="link-all"
+            data-modal-open
+            style="
+              background: none;
+              border: none;
+              cursor: pointer;
+              font-family: inherit;
+            "
+          >
+            Все объекты <i class="bi bi-arrow-right-short"></i>
+          </button>
         </div>
         <div class="objects-grid">
           <article class="card">
@@ -89,12 +111,16 @@
                 <h4>ЖК «Северный Парк»</h4>
                 <span class="price">от 12,8 млн ₽ за 45 м²</span>
               </div>
-              <a
+              <button
+                type="button"
                 class="btn-arrow"
-                href="#contact"
+                data-modal-open
+                data-object="ЖК «Северный Парк»"
                 aria-label="Подробнее о Северном Парке"
-                ><i class="bi bi-arrow-right-short"></i
-              ></a>
+                style="border: none; cursor: pointer"
+              >
+                <i class="bi bi-arrow-right-short"></i>
+              </button>
             </div>
           </article>
           <article class="card">
@@ -110,12 +136,16 @@
                 <h4>ЖК «Арт-хаус»</h4>
                 <span class="price">от 18,5 млн ₽ за 62 м²</span>
               </div>
-              <a
+              <button
+                type="button"
                 class="btn-arrow"
-                href="#contact"
+                data-modal-open
+                data-object="ЖК «Арт-хаус»"
                 aria-label="Подробнее об Арт-хаусе"
-                ><i class="bi bi-arrow-right-short"></i
-              ></a>
+                style="border: none; cursor: pointer"
+              >
+                <i class="bi bi-arrow-right-short"></i>
+              </button>
             </div>
           </article>
           <article class="card">
@@ -131,18 +161,22 @@
                 <h4>ЖК «Гранд-Резиденс»</h4>
                 <span class="price">от 27,4 млн ₽ за 78 м²</span>
               </div>
-              <a
+              <button
+                type="button"
                 class="btn-arrow"
-                href="#contact"
+                data-modal-open
+                data-object="ЖК «Гранд-Резиденс»"
                 aria-label="Подробнее о Гранд-Резиденс"
-                ><i class="bi bi-arrow-right-short"></i
-              ></a>
+                style="border: none; cursor: pointer"
+              >
+                <i class="bi bi-arrow-right-short"></i>
+              </button>
             </div>
           </article>
         </div>
       </section>
 
-      <section class="process bg-light" id="process">
+      <section class="process bg-light reveal" id="process">
         <div class="container">
           <span class="subtitle">как мы работаем</span>
           <h2>Простой и прозрачный процесс</h2>
@@ -171,7 +205,7 @@
         </div>
       </section>
 
-      <section class="expertise container" id="services">
+      <section class="expertise container reveal" id="services">
         <div class="expertise-content">
           <span class="subtitle">наша экспертиза</span>
           <h2>Глубокие знания рынка и<br />современные инструменты</h2>
@@ -206,15 +240,21 @@
         </div>
       </section>
 
-      <section class="cta-banner" id="contact">
+      <section class="cta-banner reveal" id="contact">
         <div class="cta-content">
           <h2>Готовы найти<br />специальный объект?</h2>
           <p>
             Оставьте заявку, и мы подберем лучшие<br />варианты под ваши запросы
           </p>
-          <a class="btn" href="#"
-            >Получить консультацию <i class="bi bi-arrow-right-short"></i
-          ></a>
+          <button
+            type="button"
+            class="btn"
+            data-modal-open
+            aria-haspopup="dialog"
+          >
+            <span>Получить консультацию</span>
+            <i class="bi bi-arrow-right-short"></i>
+          </button>
         </div>
       </section>
     </main>
@@ -227,7 +267,7 @@
       <nav class="footer-nav" aria-label="Навигация в подвале">
         <a href="#catalog">Каталог</a><a href="#about">О компании</a
         ><a href="#services">Услуги</a> <a href="#process">Этапы сделки</a
-        ><a href="main.html">В портфолио</a>
+        ><a href="presentation/minimalism.html">Презентация</a>
       </nav>
       <div class="socials">
         <a href="#"
@@ -239,6 +279,91 @@
         /></a>
       </div>
     </footer>
+
+    <div
+      class="modal"
+      id="consultModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="consultModalTitle"
+      aria-hidden="true"
+    >
+      <div class="modal-overlay" data-modal-close></div>
+      <div class="modal-dialog">
+        <button
+          type="button"
+          class="modal-close"
+          data-modal-close
+          aria-label="Закрыть окно"
+        >
+          <i class="bi bi-x-lg"></i>
+        </button>
+
+        <div class="modal-body">
+          <span class="modal-subtitle">консультация</span>
+          <h3 class="modal-title" id="consultModalTitle">
+            Подберем объект под ваш запрос
+          </h3>
+          <p class="modal-desc" id="modalDesc">
+            Оставьте контакты — эксперт Monolith Estate свяжется с вами в
+            течение 15 минут и предложит подходящие варианты.
+          </p>
+
+          <form class="modal-form" id="consultForm" novalidate>
+            <div class="field">
+              <label for="consultName">Имя</label>
+              <input
+                type="text"
+                id="consultName"
+                name="name"
+                placeholder="Как к вам обращаться"
+                autocomplete="name"
+                required
+              />
+            </div>
+            <div class="field">
+              <label for="consultPhone">Телефон</label>
+              <input
+                type="tel"
+                id="consultPhone"
+                name="phone"
+                placeholder="+7 (___) ___-__-__"
+                autocomplete="tel"
+                required
+              />
+            </div>
+            <div class="field">
+              <label for="consultComment">Комментарий</label>
+              <textarea
+                id="consultComment"
+                name="comment"
+                placeholder="Бюджет, локация, пожелания"
+              ></textarea>
+            </div>
+            <p class="form-error" id="formError" role="alert"></p>
+            <button type="submit" class="btn" id="consultSubmit">
+              <span>Отправить заявку</span>
+              <i class="bi bi-arrow-right-short"></i>
+            </button>
+          </form>
+
+          <div class="modal-success" id="modalSuccess">
+            <div class="modal-success-icon">
+              <i class="bi bi-check-lg"></i>
+            </div>
+            <h3>Заявка отправлена</h3>
+            <p>
+              Спасибо! Мы уже получили ваш запрос и свяжемся с вами в ближайшее
+              время.
+            </p>
+            <button type="button" class="btn" data-modal-close>
+              <span>Хорошо</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
     <script>
       document.addEventListener("DOMContentLoaded", function () {
         const menu = document.querySelector(".mobile-menu");
@@ -250,6 +375,143 @@
             }
           });
         }
+
+        // Scroll reveal
+        const reveals = document.querySelectorAll(".reveal");
+        if ("IntersectionObserver" in window && reveals.length) {
+          const observer = new IntersectionObserver(
+            (entries) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add("is-visible");
+                  observer.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.12, rootMargin: "0px 0px -40px 0px" },
+          );
+          reveals.forEach((el) => observer.observe(el));
+        } else {
+          reveals.forEach((el) => el.classList.add("is-visible"));
+        }
+
+        const modal = document.getElementById("consultModal");
+        const form = document.getElementById("consultForm");
+        const success = document.getElementById("modalSuccess");
+        const errorEl = document.getElementById("formError");
+        const descEl = document.getElementById("modalDesc");
+        const nameInput = document.getElementById("consultName");
+        const phoneInput = document.getElementById("consultPhone");
+        const submitBtn = document.getElementById("consultSubmit");
+        const openers = document.querySelectorAll("[data-modal-open]");
+        let lastFocused = null;
+
+        function openModal(trigger) {
+          if (!modal) return;
+          lastFocused = document.activeElement;
+          const object = trigger && trigger.dataset.object;
+          if (descEl) {
+            descEl.textContent = object
+              ? `Запросите подробную презентацию и условия по объекту ${object}. Эксперт свяжется с вами в течение 15 минут.`
+              : "Оставьте контакты — эксперт Monolith Estate свяжется с вами в течение 15 минут и предложит подходящие варианты.";
+          }
+          modal.classList.add("is-open");
+          modal.setAttribute("aria-hidden", "false");
+          document.body.classList.add("modal-open");
+          setTimeout(() => {
+            if (nameInput) nameInput.focus();
+          }, 260);
+        }
+
+        function closeModal() {
+          if (!modal || !modal.classList.contains("is-open")) return;
+          modal.classList.remove("is-open");
+          modal.setAttribute("aria-hidden", "true");
+          document.body.classList.remove("modal-open");
+          if (lastFocused && typeof lastFocused.focus === "function") {
+            lastFocused.focus();
+          }
+        }
+
+        function resetModalState() {
+          if (form) {
+            form.reset();
+            form.style.display = "";
+          }
+          if (success) success.classList.remove("is-visible");
+          if (errorEl) {
+            errorEl.textContent = "";
+            errorEl.classList.remove("is-visible");
+          }
+          if (nameInput) nameInput.classList.remove("is-invalid");
+          if (phoneInput) phoneInput.classList.remove("is-invalid");
+          if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.classList.remove("is-loading");
+            const span = submitBtn.querySelector("span");
+            if (span) span.textContent = "Отправить заявку";
+          }
+        }
+
+        openers.forEach((btn) => {
+          btn.addEventListener("click", () => {
+            resetModalState();
+            openModal(btn);
+          });
+        });
+
+        modal
+          ?.querySelectorAll("[data-modal-close]")
+          .forEach((el) => el.addEventListener("click", closeModal));
+
+        document.addEventListener("keydown", (e) => {
+          if (e.key === "Escape") closeModal();
+        });
+
+        form?.addEventListener("submit", (e) => {
+          e.preventDefault();
+          const name = nameInput.value.trim();
+          const phone = phoneInput.value.trim();
+          const phoneDigits = phone.replace(/\D/g, "");
+
+          let valid = true;
+          if (errorEl) {
+            errorEl.textContent = "";
+            errorEl.classList.remove("is-visible");
+          }
+          nameInput.classList.remove("is-invalid");
+          phoneInput.classList.remove("is-invalid");
+
+          if (name.length < 2) {
+            nameInput.classList.add("is-invalid");
+            valid = false;
+          }
+          if (phoneDigits.length < 10) {
+            phoneInput.classList.add("is-invalid");
+            valid = false;
+          }
+
+          if (!valid) {
+            if (errorEl) {
+              errorEl.textContent =
+                "Пожалуйста, укажите имя и корректный телефон.";
+              errorEl.classList.add("is-visible");
+            }
+            return;
+          }
+
+          if (submitBtn) {
+            submitBtn.disabled = true;
+            submitBtn.classList.add("is-loading");
+            const span = submitBtn.querySelector("span");
+            if (span) span.textContent = "Отправляем...";
+          }
+
+          setTimeout(() => {
+            if (form) form.style.display = "none";
+            if (success) success.classList.add("is-visible");
+          }, 700);
+        });
       });
     </script>
   </body>

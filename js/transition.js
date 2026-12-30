@@ -2,6 +2,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const btn = document.querySelector(".btn");
   if (!btn) return;
 
+  const TARGET_URL = "../html/main.html";
   let bursted = false;
 
   btn.addEventListener("click", () => {
@@ -11,9 +12,7 @@ document.addEventListener("DOMContentLoaded", () => {
     document.body.classList.add("is-bursting");
 
     setTimeout(() => {
-      requestAnimationFrame(() => {
-        window.location.href = "../html/main.html";
-      });
+      window.location.replace(TARGET_URL);
     }, 900);
   });
 });
